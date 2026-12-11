@@ -1,7 +1,7 @@
 # Pista Norte 4x4 · CRM de fuente única de verdad
 
 > Proyecto individual ESIC · *Build your own CRM* · 2026-27. **Todos los datos son inventados** (emails en dominios reservados example.com/.org/.net).
-> App en vivo: `PEGA_AQUI_TU_URL.vercel.app` · Vídeo: `PEGA_AQUI_EL_ENLACE`
+> App en vivo: `(https://pista-norte-3x2kk5rht-gago6.vercel.app)` · Vídeo: `PEGA_AQUI_EL_ENLACE`
 
 ## El negocio y el problema
 Pista Norte 4x4 es un club de rutas todoterreno con tienda online de accesorios que capta contactos en ferias. Su cliente vive en tres sitios que no se hablan:
