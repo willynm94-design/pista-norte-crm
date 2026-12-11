@@ -1,0 +1,249 @@
+pedido_id,nombre,email_cliente,ciudad_envio,fecha_pedido,producto,categoria,importe_eur,newsletter
+T-0001,Natalia Ramírez Cortés,natalia.ramirez945@example.net,Madrid,2024-01-15,Tablas de arena,recuperacion,115.11,1
+T-0002,Andrés  Iglesias Ramírez,andres.iglesias521@example.org,Madrid,2024-01-21,Tablas de arena,recuperacion,73.25,1
+T-0003,TERESA  RAMOS ÁLVAREZ,Teresa.Ramos672@Example.Org,Madrid,2024-02-03,Kit de recuperación (eslingas y grilletes),recuperacion,106.45,1
+T-0004,Daniel Marín Garrido,Daniel.Marin606@Example.Org,Madrid,2024-02-08,Faros auxiliares LED,iluminacion,110.67,0
+T-0005,Carmen Santos Hernández,carmen.santos393@example.net,Madrid,2024-02-13,Kit herramientas de campo,equipamiento,106.38,1
+T-0006,Inés  García,ines.garcia283@example.com,Madrid,2024-02-29,Snorkel,equipamiento,164.72,1
+T-0007,HUGO CASTRO SANTOS,hugo.castro872@example.com,Ávila,2024-03-01,Neumáticos AT 265/70 R16 (juego),neumaticos,793.84,0
+T-0008,Paula Gómez Garrido, paula.gomez441@example.net ,Albacete,2024-03-25,Neumáticos AT 265/70 R16 (juego),neumaticos,551.40,1
+T-0009,Silvia Alonso Ramos,SILVIA.ALONSO389@EXAMPLE.NET,Albacete,2024-03-29,Barra LED 30 pulgadas,iluminacion,231.33,0
+T-0010,Sandra Núñez,sandra.nunez787@example.com,Madrid,2024-03-30,Neumáticos AT 265/70 R16 (juego),neumaticos,587.43,0
+T-0011,Daniel  Romero Castillo , daniel.romero135@example.org  ,Zaragoza,2024-04-07,Barra LED 30 pulgadas,iluminacion,181.73,1
+T-0012,Inés  Álvarez Hernández, ines.alvarez357@example.net ,Cuenca,2024-04-09,Barra LED 30 pulgadas,iluminacion,166.05,1
+T-0013,Paula García Vázquez,paula.garcia21@example.com,Madrid,2024-04-12,Kit herramientas de campo,equipamiento,78.45,1
+T-0014,Carmen Santos Hernández,carmen.santos393@example.net,Madrid,2024-04-21,Neumáticos AT 265/70 R16 (juego),neumaticos,878.39,1
+T-0015,Ivan Fernandez Rubio,Ivan.Fernandez544@Example.Com,Madrid,2024-04-30,Tablas de arena,recuperacion,117.07,0
+T-0016,Beatriz  Sánchez Muñoz ,beatriz.sanchez968@example.com,Guadalajara,2024-05-03,Kit de recuperación (eslingas y grilletes),recuperacion,80.40,
+T-0017,Adrián Fernández García,adrian.fernandez152@example.org,Madrid,2024-05-24,Portaequipajes de techo,equipamiento,271.20,1
+T-0018,Alberto Jiménez Garrido, alberto.jimenez518@example.org  ,Segovia,2024-06-12,Tablas de arena,recuperacion,129.76,1
+T-0019,Marcos  Blanco García ,marcos.blanco513@example.org,Madrid,2024-06-12,Faros auxiliares LED,iluminacion,159.70,1
+T-0020,Patricia Álvarez Marín,patricia.alvarez999@example.net,Toledo,2024-06-15,Neumáticos AT 265/70 R16 (juego),neumaticos,799.59,0
+T-0021,GONZALO BLANCO GUTIÉRREZ ,,Guadalajara,2024-06-16,Cabrestante eléctrico 9500 lb,recuperacion,539.51,
+T-0022,Álvaro Blanco,alvaro.blanco354@example.org,Guadalajara,2024-06-18,Tablas de arena,recuperacion,125.27,1
+T-0023,Javier  Jiménez Martín ,JAVIER.JIMENEZ745@EXAMPLE.ORG,Toledo,2024-06-26,Barra LED 30 pulgadas,iluminacion,201.17,1
+T-0024,Carlos Martin Castro,,Madrid,2024-07-12,Barra LED 30 pulgadas,iluminacion,126.27,1
+T-0025,MARTA SÁNCHEZ CASTRO,MARTA.SANCHEZ975@EXAMPLE.NET,Toledo,2024-07-12,Cabrestante eléctrico 9500 lb,recuperacion,502.44,1
+T-0026,Patricia Álvarez Marín,patricia.alvarez999@example.net,Toledo,2024-07-17,Amortiguadores reforzados,suspension,689.73,0
+T-0027,Pablo Jiménez, PABLO.JIMENEZ700@EXAMPLE.NET  ,Cuenca,2024-07-21,Amortiguadores reforzados,suspension,701.51,0
+T-0028,Beatriz Martin Perez,beatriz.martin20@example.net,Ávila,2024-08-18,Kit de recuperación (eslingas y grilletes),recuperacion,95.84,0
+T-0029,Beatriz Martínez Torres,beatriz.martinez604@example.com,Guadalajara,2024-08-27,Kit suspensión +5 cm,suspension,940.23,1
+T-0030,Silvia Romero Gómez,silvia.romero287@example.org,Madrid,2024-09-01,Tablas de arena,recuperacion,105.89,0
+T-0031,Daniel Romero Castillo ,daniel.romero135@example.org  ,Zaragoza,2024-09-01,Compresor portátil 12V,equipamiento,78.54,1
+T-0032,Pablo Rubio Núñez,pablo.rubio330@example.net,Cuenca,2024-09-03,Snorkel,equipamiento,164.59,1
+T-0033,Beatriz Martínez Torres,beatriz.martinez604@example.com ,Guadalajara,2024-09-09,Kit suspensión +5 cm,suspension,820.76,1
+T-0034,Javier Domínguez Alonso,javier.dominguez235@example.net,Guadalajara,2024-09-21,Faros auxiliares LED,iluminacion,161.33,1
+T-0035,Óscar Gil Medina, oscar.gil768@example.org  ,Madrid,2024-09-21,Portaequipajes de techo,equipamiento,183.57,0
+T-0036,Diego  Vázquez Ramos,diego.vazquez158@example.net,Valladolid,2024-09-23,Snorkel,equipamiento,220.51,0
+T-0037,CARMEN SANTOS HERNÁNDEZ,carmen.santos393@example.net,Madrid,2024-09-24,Compresor portátil 12V,equipamiento,75.42,1
+T-0038,Patricia Molina Marín,patricia.molina459@example.org ,Zaragoza,2024-10-07,Portaequipajes de techo,equipamiento,249.05,
+T-0039,Miguel Díaz Ortega,Miguel.Diaz572@Example.Org ,Madrid,2024-10-10,Tablas de arena,recuperacion,82.78,1
+T-0040,Miguel Navarro Medina ,miguel.navarro861@example.com  ,Ávila,2024-10-14,Compresor portátil 12V,equipamiento,173.74,
+T-0041,Óscar Sanz Ramírez,oscar.sanz443@example.com,Zaragoza,2024-10-21,Barra LED 30 pulgadas,iluminacion,169.41,1
+T-0042,Lucía Alonso Molina,lucia.alonso791@example.net,Valladolid,2024-11-24,Kit de recuperación (eslingas y grilletes),recuperacion,133.40,1
+T-0043,Irene Ruiz Díaz,IRENE.RUIZ442@EXAMPLE.NET,Madrid,2024-11-25,Kit de recuperación (eslingas y grilletes),recuperacion,121.43,0
+T-0044,Alberto Jiménez Garrido,alberto.jimenez518@example.org,Segovia,2024-12-03,Kit suspensión +5 cm,suspension,854.71,1
+T-0045,Inés García Blanco,ines.garcia283@example.com,Madrid,2024-12-21,Faros auxiliares LED,iluminacion,65.99,1
+T-0046,ÁLVARO RAMOS ROMERO,,Madrid,2024-12-25,Faros auxiliares LED,iluminacion,92.89,1
+T-0047,Álvaro  Serrano Gil,alvaro.serrano719@example.net,Guadalajara,2025-01-07,Kit de recuperación (eslingas y grilletes),recuperacion,134.33,1
+T-0048,Rafael Martinez Martinez,RAFAEL.MARTINEZ444@EXAMPLE.ORG,Madrid,2025-01-11,Portaequipajes de techo,equipamiento,251.80,0
+T-0049,Adrián Cortés Torres,adrian.cortes885@example.com,Madrid,2025-02-04,Kit herramientas de campo,equipamiento,92.81,1
+T-0050,Silvia Ruiz,silvia.ruiz600@example.net ,Guadalajara,2025-02-23,Compresor portátil 12V,equipamiento,143.36,0
+T-0051,Sergio Castro Cortés ,sergio.castro21@example.net,Guadalajara,2025-03-13,Kit herramientas de campo,equipamiento,64.49,1
+T-0052,Alberto López Cortés,alberto.lopez434@example.net,Madrid,2025-03-24,Portaequipajes de techo,equipamiento,215.42,0
+T-0053,Rubén  Sanz Ortega,Ruben.Sanz256@Example.Net,Guadalajara,2025-04-26,Cabrestante eléctrico 9500 lb,recuperacion,605.19,0
+T-0054,Patricia Gutiérrez Sánchez,patricia.gutierrez46@example.com,Cuenca,2025-04-30,Compresor portátil 12V,equipamiento,91.12,0
+T-0055,Daniel Díaz, daniel.diaz353@example.net  ,Madrid,2025-05-08,Kit de recuperación (eslingas y grilletes),recuperacion,91.81,0
+T-0056,Alberto Jiménez Garrido,alberto.jimenez518@example.org,Segovia,2025-05-18,Tablas de arena,recuperacion,107.35,1
+T-0057,Cristina Hernandez Blanco,Cristina.Hernandez464@Example.Org ,Albacete,2025-05-23,Snorkel,equipamiento,150.33,0
+T-0058,Diego Pérez, diego.perez295@example.org ,Madrid,2025-05-27,Kit herramientas de campo,equipamiento,86.24,1
+T-0059,Sandra Torres Medina,SANDRA.TORRES653@EXAMPLE.NET,Guadalajara,2025-07-02,Kit de recuperación (eslingas y grilletes),recuperacion,66.09,0
+T-0060,NATALIA  MUÑOZ,natalia.munoz759@example.net,Guadalajara,2025-07-19,Barra LED 30 pulgadas,iluminacion,174.07,0
+T-0234,MIGUEL NAVARRO MEDINA,miguel.navarro861@example.com,Ávila,2026-11-08,Tablas de arena,recuperacion,93.51,0
+T-0061,Hugo  Ramos Lopez,hugo.ramos51@example.com,Guadalajara,2025-07-20,Amortiguadores reforzados,suspension,317.41,0
+T-0062,Sandra Vázquez Torres,SANDRA.VAZQUEZ262@EXAMPLE.NET,Guadalajara,2025-07-22,Tablas de arena,recuperacion,90.73,1
+T-0063,Pablo Lopez Cortes,PABLO.LOPEZ625@EXAMPLE.NET,Guadalajara,2025-07-22,Kit suspensión +5 cm,suspension,495.43,0
+T-0064,Laura  Rubio Medina,laura.rubio280@example.com,Madrid,2025-07-23,Barra LED 30 pulgadas,iluminacion,190.97,1
+T-0065,Silvia Domínguez Gutiérrez,silvia.dominguez353@example.net,Albacete,2025-08-07,Neumáticos AT 265/70 R16 (juego),neumaticos,788.94,1
+T-0066,Alvaro Ramos,alvaro.ramos119@example.org,Madrid,2025-08-10,Compresor portátil 12V,equipamiento,137.62,1
+T-0067,ALBERTO DOMÍNGUEZ MARÍN ,alberto.dominguez341@example.org ,Toledo,2025-08-17,Kit de recuperación (eslingas y grilletes),recuperacion,117.01,0
+T-0068,Marcos Alonso Jiménez,marcos.alonso751@example.org,Albacete,2025-08-17,Neumáticos AT 265/70 R16 (juego),neumaticos,648.63,0
+T-0069,Daniel Medina Alonso,daniel.medina100@example.net,Segovia,2025-08-20,Snorkel,equipamiento,202.84,1
+T-0070,Marta Sánchez Castro,Marta.Sanchez975@Example.Net,Toledo,2025-08-21,Tablas de arena,recuperacion,120.65,1
+T-0071,Irene Domínguez Alonso,,Guadalajara,2025-08-24,Amortiguadores reforzados,suspension,385.63,0
+T-0072,Pablo Rubio Núñez, pablo.rubio330@example.net ,Cuenca,2025-09-01,Kit de recuperación (eslingas y grilletes),recuperacion,122.21,
+T-0073,Raquel Fernández Navarro,raquel.fernandez29@example.org,Guadalajara,2025-09-05,Cabrestante eléctrico 9500 lb,recuperacion,395.39,1
+T-0074,Beatriz Marín Molina, beatriz.marin257@example.net  ,Albacete,2025-09-06,Amortiguadores reforzados,suspension,697.30,0
+T-0174,Sandra Ortega,sandra.ortega97@example.net,Zaragoza,2026-06-02,Cabrestante eléctrico 9500 lb,recuperacion,573.25,1
+T-0075,Gonzalo Marín,gonzalo.marin359@example.com,Guadalajara,2025-09-09,Barra LED 30 pulgadas,iluminacion,134.34,1
+T-0076,Pablo Sanchez Gomez,pablo.sanchez995@example.org,Valladolid,2025-09-10,Portaequipajes de techo,equipamiento,326.27,1
+T-0077,Rafael Ramos Romero,Rafael.Ramos584@Example.Net,Madrid,2025-09-12,Snorkel,equipamiento,121.70,1
+T-0078,Diego Muñoz,diego.munoz401@example.com,Ávila,2025-09-12,Neumáticos AT 265/70 R16 (juego),neumaticos,625.59,1
+T-0079,Hugo Fernández Domínguez,hugo.fernandez906@example.com,Madrid,2025-09-14,Tablas de arena,recuperacion,112.43,1
+T-0080,Silvia Domínguez,silvia.dominguez353@example.net,Albacete,2025-09-16,Faros auxiliares LED,iluminacion,62.13,1
+T-0081,Julia Domínguez García,julia.dominguez962@example.org,Toledo,2025-09-18,Kit de recuperación (eslingas y grilletes),recuperacion,123.69,1
+T-0082,Miguel Blanco Gutiérrez,miguel.blanco663@example.com,Zaragoza,2025-09-19,Barra LED 30 pulgadas,iluminacion,172.94,0
+T-0083,Beatriz Álvarez López,beatriz.alvarez255@example.com,Guadalajara,2025-09-19,Tablas de arena,recuperacion,123.38,0
+T-0084,TERESA RAMOS,TERESA.RAMOS672@EXAMPLE.ORG ,Madrid,2025-09-20,Cabrestante eléctrico 9500 lb,recuperacion,427.59,1
+T-0085,Jorge Gómez Ortega,jorge.gomez772@example.com,Ávila,2025-09-20,Compresor portátil 12V,equipamiento,120.75,0
+T-0086,Miguel Pérez Moreno,MIGUEL.PEREZ303@EXAMPLE.COM,Madrid,2025-09-23,Faros auxiliares LED,iluminacion,147.73,1
+T-0087,Raquel López Gil,raquel.lopez871@example.org,Toledo,2025-09-25,Barra LED 30 pulgadas,iluminacion,150.89,1
+T-0088,Pablo García Gómez,PABLO.GARCIA473@EXAMPLE.COM,Guadalajara,2025-09-30,Tablas de arena,recuperacion,99.04,0
+T-0089,Lucía López Ortega,LUCIA.LOPEZ343@EXAMPLE.COM,Madrid,2025-09-30,Neumáticos AT 265/70 R16 (juego),neumaticos,710.24,1
+T-0090,María Sánchez Rubio ,maria.sanchez541@example.com,Valladolid,2025-10-01,Barra LED 30 pulgadas,iluminacion,150.98,1
+T-0091,Óscar Sanz Ramírez,oscar.sanz443@example.com,Zaragoza,2025-10-02,Barra LED 30 pulgadas,iluminacion,236.35,1
+T-0092,Iván Martín Serrano,ivan.martin414@example.com,Madrid,2025-10-07,Compresor portátil 12V,equipamiento,163.47,1
+T-0093,Marcos Medina,MARCOS.MEDINA851@EXAMPLE.NET,Albacete,2025-10-08,Compresor portátil 12V,equipamiento,151.32,0
+T-0094,Inés Díaz Garrido,ines.diaz842@example.com,Madrid,2025-10-09,Cabrestante eléctrico 9500 lb,recuperacion,409.65,1
+T-0095,Daniel  Ruiz Vázquez ,DANIEL.RUIZ18@EXAMPLE.ORG,Toledo,2025-10-10,Faros auxiliares LED,iluminacion,92.30,0
+T-0096,Lucía López Ortega,lucia.lopez343@example.com,Madrid,2025-10-11,Kit herramientas de campo,equipamiento,46.94,1
+T-0097,Silvia Ortega Gutiérrez,silvia.ortega259@example.net,Guadalajara,2025-10-11,Cabrestante eléctrico 9500 lb,recuperacion,604.10,0
+T-0098,Miguel Gil ,miguel.gil864@example.com,Valladolid,2025-10-17,Portaequipajes de techo,equipamiento,187.10,1
+T-0099,Iván Moreno Hernández ,ivan.moreno703@example.net,Cuenca,2025-10-18,Snorkel,equipamiento,210.10,1
+T-0100,Irene Gil Serrano,irene.gil53@example.net,Albacete,2025-10-23,Kit herramientas de campo,equipamiento,82.70,0
+T-0101,Alvaro  Dominguez Castro ,ALVARO.DOMINGUEZ493@EXAMPLE.COM,Madrid,2025-10-24,Snorkel,equipamiento,160.61,1
+T-0102,Iván Moreno Hernández,ivan.moreno703@example.net,Cuenca,2025-10-25,Kit suspensión +5 cm,suspension,815.11,1
+T-0103,Paula  Navarro Navarro,paula.navarro301@example.net,Cuenca,2025-10-30,Cabrestante eléctrico 9500 lb,recuperacion,618.17,1
+T-0104,Sergio Castro Cortés,sergio.castro21@example.net,Guadalajara,2025-11-01,Cabrestante eléctrico 9500 lb,recuperacion,452.27,1
+T-0105,Iván Hernández Pérez,Ivan.Hernandez855@Example.Com,Madrid,2025-11-01,Compresor portátil 12V,equipamiento,96.69,1
+T-0106,Javier Hernández Ruiz,javier.hernandez636@example.com,Guadalajara,2025-11-03,Faros auxiliares LED,iluminacion,76.28,1
+T-0107,Miguel Gil Martínez,miguel.gil864@example.com,Valladolid,2025-11-07,Neumáticos AT 265/70 R16 (juego),neumaticos,944.13,1
+T-0108,PAULA GARCÍA MORENO,PAULA.GARCIA804@EXAMPLE.COM,Guadalajara,2025-11-12,Kit suspensión +5 cm,suspension,519.15,0
+T-0109,Nuria  Molina Castillo,nuria.molina347@example.net,Albacete,2025-11-17,Portaequipajes de techo,equipamiento,334.09,
+T-0110,Álvaro  Iglesias Muñoz,ALVARO.IGLESIAS793@EXAMPLE.COM,Toledo,2025-11-22,Compresor portátil 12V,equipamiento,116.45,1
+T-0111,Irene  Ruiz Diaz,Irene.Ruiz442@Example.Net,Madrid,2025-11-23,Barra LED 30 pulgadas,iluminacion,145.97,0
+T-0112,CARMEN MARÍN CASTRO,carmen.marin904@example.net,Ávila,2025-11-25,Kit herramientas de campo,equipamiento,84.72,0
+T-0113,BEATRIZ MARTÍNEZ TORRES,beatriz.martinez604@example.com,Guadalajara,2025-11-27,Amortiguadores reforzados,suspension,622.17,1
+T-0114,Lucía Alonso,Lucia.Alonso791@Example.Net,Valladolid,2025-12-01,Amortiguadores reforzados,suspension,322.45,1
+T-0115,SANDRA GIL,sandra.gil159@example.net,Madrid,2025-12-04,Compresor portátil 12V,equipamiento,155.94,0
+T-0116,Nuria  Munoz Perez,nuria.munoz863@example.com,Cuenca,2025-12-04,Cabrestante eléctrico 9500 lb,recuperacion,460.26,1
+T-0117,Lucía Moreno Martínez,lucia.moreno583@example.net,Valladolid,2025-12-09,Portaequipajes de techo,equipamiento,301.06,1
+T-0118,Silvia Gutiérrez Marín,silvia.gutierrez70@example.net,Madrid,2025-12-13,Cabrestante eléctrico 9500 lb,recuperacion,546.95,1
+T-0119,Oscar Serrano Fernandez,oscar.serrano510@example.net  ,Guadalajara,2025-12-16,Portaequipajes de techo,equipamiento,359.65,1
+T-0120,Silvia Ruiz Garrido,silvia.ruiz741@example.com,Guadalajara,2025-12-19,Neumáticos AT 265/70 R16 (juego),neumaticos,734.06,1
+T-0121,Victor Cortes Castillo,VICTOR.CORTES998@EXAMPLE.ORG,Madrid,2025-12-27,Faros auxiliares LED,iluminacion,134.03,1
+T-0122,Paula Gómez Garrido,paula.gomez441@example.net,Albacete,2025-12-29,Barra LED 30 pulgadas,iluminacion,232.16,0
+T-0123,Teresa Medina Martín,teresa.medina16@example.com,Albacete,2026-01-04,Kit de recuperación (eslingas y grilletes),recuperacion,67.06,1
+T-0124,Alicia  Blanco,alicia.blanco800@example.com,Guadalajara,2026-01-08,Portaequipajes de techo,equipamiento,306.34,1
+T-0125,Hugo Gómez Vázquez,hugo.gomez499@example.net,Ávila,2026-01-13,Amortiguadores reforzados,suspension,635.63,0
+T-0126,Laura Martín Martín,laura.martin400@example.net,Guadalajara,2026-01-21,Amortiguadores reforzados,suspension,355.84,1
+T-0127,Carmen Muñoz Rubio, carmen.munoz208@example.net ,Segovia,2026-01-26,Snorkel,equipamiento,112.03,1
+T-0128,Diego Pérez Navarro,DIEGO.PEREZ295@EXAMPLE.ORG,Madrid,2026-02-02,Kit herramientas de campo,equipamiento,116.73,
+T-0129,Álvaro  Domínguez Gómez ,alvaro.dominguez462@example.org,Madrid,2026-02-03,Cabrestante eléctrico 9500 lb,recuperacion,420.45,1
+T-0130,Elena Garrido Vázquez,elena.garrido203@example.org,Zaragoza,2026-02-03,Kit suspensión +5 cm,suspension,979.15,1
+T-0131,Irene Ruiz Díaz,IRENE.RUIZ442@EXAMPLE.NET,Madrid,2026-02-10,Cabrestante eléctrico 9500 lb,recuperacion,448.42,0
+T-0132,Cristina Navarro Domínguez,cristina.navarro357@example.com,Guadalajara,2026-02-16,Kit de recuperación (eslingas y grilletes),recuperacion,71.29,1
+T-0133,Carmen Marin Castro,Carmen.Marin904@Example.Net,Ávila,2026-02-17,Tablas de arena,recuperacion,82.10,1
+T-0134,María Martínez,maria.martinez108@example.com,Madrid,2026-02-18,Cabrestante eléctrico 9500 lb,recuperacion,595.22,0
+T-0135,Raquel Álvarez García,RAQUEL.ALVAREZ832@EXAMPLE.NET,Guadalajara,2026-02-20,Compresor portátil 12V,equipamiento,114.10,1
+T-0136,Raquel Castillo García,raquel.castillo820@example.org,Madrid,2026-02-23,Kit de recuperación (eslingas y grilletes),recuperacion,87.34,0
+T-0137,Hugo Ruiz Gutiérrez,hugo.ruiz767@example.com,Madrid,2026-02-28,Faros auxiliares LED,iluminacion,136.70,
+T-0138,PATRICIA PÉREZ GARRIDO,patricia.perez363@example.org,Madrid,2026-03-04,Cabrestante eléctrico 9500 lb,recuperacion,569.66,1
+T-0139,Inés Castro Vázquez,ines.castro53@example.org ,Guadalajara,2026-03-05,Neumáticos AT 265/70 R16 (juego),neumaticos,658.90,
+T-0025,MARTA SÁNCHEZ CASTRO,MARTA.SANCHEZ975@EXAMPLE.NET,Toledo,2024-07-12,Cabrestante eléctrico 9500 lb,recuperacion,502.44,1
+T-0140,Natalia Ramírez Cortés,natalia.ramirez945@example.net,Madrid,2026-03-05,Barra LED 30 pulgadas,iluminacion,94.12,0
+T-0141,Andrés Marín Martínez,Andres.Marin853@Example.Com ,Cuenca,2026-03-21,Portaequipajes de techo,equipamiento,185.68,1
+T-0142,Jorge Navarro Fernandez,jorge.navarro492@example.org,Segovia,2026-03-24,Tablas de arena,recuperacion,117.28,1
+T-0143,Inés  García Blanco,INES.GARCIA283@EXAMPLE.COM,Madrid,2026-03-25,Compresor portátil 12V,equipamiento,94.86,1
+T-0144,Inés Romero Domínguez,ines.romero310@example.net,Guadalajara,2026-03-27,Amortiguadores reforzados,suspension,509.98,0
+T-0145,Teresa Medina Martín,Teresa.Medina16@Example.Com,Albacete,2026-03-27,Kit de recuperación (eslingas y grilletes),recuperacion,74.33,1
+T-0146,Álvaro Domínguez Castro,alvaro.dominguez493@example.com,Madrid,2026-03-29,Kit herramientas de campo,equipamiento,48.70,1
+T-0147,Andrés  López Romero,andres.lopez211@example.org,Guadalajara,2026-03-29,Snorkel,equipamiento,134.27,0
+T-0148,Inés Gil Blanco,Ines.Gil903@Example.Net,Zaragoza,2026-04-02,Neumáticos AT 265/70 R16 (juego),neumaticos,856.46,0
+T-0149,Marcos Blanco,MARCOS.BLANCO513@EXAMPLE.ORG,Madrid,2026-04-04,Kit suspensión +5 cm,suspension,787.09,1
+T-0150,Natalia Muñoz Santos,natalia.munoz759@example.net,Guadalajara,2026-04-06,Barra LED 30 pulgadas,iluminacion,137.96,0
+T-0151,Miguel Gil Martínez,miguel.gil864@example.com,Valladolid,2026-04-11,Kit herramientas de campo,equipamiento,111.90,1
+T-0152,Patricia Romero Gutiérrez,patricia.romero477@example.org,Madrid,2026-04-14,Snorkel,equipamiento,189.80,0
+T-0153,Natalia Muñoz Santos,natalia.munoz759@example.net,Guadalajara,2026-04-15,Barra LED 30 pulgadas,iluminacion,169.93,0
+T-0154,Inés Martínez Romero ,ines.martinez890@example.org,Segovia,2026-04-17,Faros auxiliares LED,iluminacion,125.78,1
+T-0155,Sergio Castro Cortés,sergio.castro21@example.net  ,Guadalajara,2026-04-17,Kit herramientas de campo,equipamiento,81.69,0
+T-0156,Javier Alonso Molina,javier.alonso931@example.com,Madrid,2026-04-17,Neumáticos AT 265/70 R16 (juego),neumaticos,758.58,0
+T-0157,Inés Álvarez Hernández,Ines.Alvarez357@Example.Net,Cuenca,2026-04-20,Kit herramientas de campo,equipamiento,56.71,1
+T-0158,Andrés Navarro Moreno, andres.navarro564@example.org  ,Madrid,2026-04-20,Faros auxiliares LED,iluminacion,101.10,1
+T-0159,Sergio  Vázquez Ramos, sergio.vazquez956@example.net ,Guadalajara,2026-04-23,Kit herramientas de campo,equipamiento,110.28,0
+T-0160,Laura Rubio Medina,Laura.Rubio280@Example.Com,Madrid,2026-04-28,Barra LED 30 pulgadas,iluminacion,166.58,1
+T-0161,Miguel Gil Martínez,Miguel.Gil864@Example.Com,Valladolid,2026-05-01,Amortiguadores reforzados,suspension,303.80,1
+T-0162,Adrián Cortés Torres,,Madrid,2026-05-04,Compresor portátil 12V,equipamiento,175.64,1
+T-0163,Alberto López,alberto.lopez434@example.net,Madrid,2026-05-12,Cabrestante eléctrico 9500 lb,recuperacion,521.54,0
+T-0164,Sergio Castro Cortés,sergio.castro21@example.net,Guadalajara,2026-05-13,Kit herramientas de campo,equipamiento,66.92,0
+T-0165,JULIA RAMOS NAVARRO,julia.ramos375@example.net,Guadalajara,2026-05-17,Portaequipajes de techo,equipamiento,209.93,1
+T-0166,Paula García Vázquez,paula.garcia21@example.com,Madrid,2026-05-18,Tablas de arena,recuperacion,97.68,1
+T-0167,JULIA RAMOS NAVARRO, JULIA.RAMOS375@EXAMPLE.NET ,Guadalajara,2026-05-21,Snorkel,equipamiento,141.54,
+T-0168,Carlos Martín Castro,carlos.martin136@example.org,Madrid,2026-05-22,Portaequipajes de techo,equipamiento,287.89,0
+T-0169,Beatriz Sánchez Muñoz,,Guadalajara,2026-05-26,Kit de recuperación (eslingas y grilletes),recuperacion,68.76,1
+T-0170,Patricia Gutiérrez Sánchez,Patricia.Gutierrez46@Example.Com,Cuenca,2026-05-27,Snorkel,equipamiento,203.06,0
+T-0171,Silvia Gómez Martínez,silvia.gomez694@example.net,Zaragoza,2026-05-29,Snorkel,equipamiento,222.15,0
+T-0172,Diego Vázquez,diego.vazquez158@example.net,Valladolid,2026-05-31,Snorkel,equipamiento,156.37,0
+T-0173,Pablo Rubio Núñez,pablo.rubio330@example.net,Cuenca,2026-06-02,Portaequipajes de techo,equipamiento,217.55,1
+T-0174,Sandra Ortega,sandra.ortega97@example.net,Zaragoza,2026-06-02,Cabrestante eléctrico 9500 lb,recuperacion,573.25,1
+T-0175,JULIA SANTOS PÉREZ,julia.santos102@example.org,Madrid,2026-06-02,Snorkel,equipamiento,256.79,1
+T-0176,Cristina Perez Ruiz,,Toledo,2026-06-05,Neumáticos AT 265/70 R16 (juego),neumaticos,955.36,1
+T-0177,Raquel Martín Navarro ,RAQUEL.MARTIN723@EXAMPLE.COM  ,Ávila,2026-06-08,Compresor portátil 12V,equipamiento,163.05,0
+T-0178,LUCÍA LÓPEZ ORTEGA,lucia.lopez343@example.com,Madrid,2026-06-09,Neumáticos AT 265/70 R16 (juego),neumaticos,869.43,1
+T-0179,Adrián Fernández Blanco,adrian.fernandez731@example.net,Madrid,2026-06-09,Kit herramientas de campo,equipamiento,53.75,1
+T-0180,Andrés Marín Martínez ,andres.marin853@example.com ,Cuenca,2026-06-10,Kit herramientas de campo,equipamiento,98.74,1
+T-0181,Andrés Marín Martínez,andres.marin853@example.com,Cuenca,2026-06-10,Snorkel,equipamiento,162.05,1
+T-0182,Pablo Ramos, pablo.ramos450@example.net  ,Madrid,2026-06-12,Compresor portátil 12V,equipamiento,82.38,1
+T-0183,Iván Martín Serrano,ivan.martin414@example.com  ,Madrid,2026-06-13,Neumáticos AT 265/70 R16 (juego),neumaticos,756.36,1
+T-0184,Raquel Álvarez García,Raquel.Alvarez832@Example.Net,Guadalajara,2026-06-16,Faros auxiliares LED,iluminacion,84.53,1
+T-0185,Teresa  Torres Rubio,teresa.torres816@example.org,Valladolid,2026-06-17,Faros auxiliares LED,iluminacion,131.33,0
+T-0186,JULIA RAMOS NAVARRO,Julia.Ramos375@Example.Net,Guadalajara,2026-06-20,Neumáticos AT 265/70 R16 (juego),neumaticos,669.68,1
+T-0187,PAULA IGLESIAS TORRES , PAULA.IGLESIAS913@EXAMPLE.COM  ,Ávila,2026-06-22,Compresor portátil 12V,equipamiento,122.44,
+T-0188,Lucia Navarro Ramos,lucia.navarro227@example.net,Ávila,2026-07-06,Barra LED 30 pulgadas,iluminacion,103.22,1
+T-0189,Daniel Ortega Ramírez,daniel.ortega847@example.org,Madrid,2026-07-10,Compresor portátil 12V,equipamiento,173.43,
+T-0190,Teresa Fernández Molina,teresa.fernandez82@example.org,Segovia,2026-07-10,Snorkel,equipamiento,237.10,1
+T-0191,DANIEL ROMERO,daniel.romero135@example.org,Zaragoza,2026-07-14,Amortiguadores reforzados,suspension,619.18,0
+T-0192,Alicia Ruiz Castro,Alicia.Ruiz592@Example.Net,Madrid,2026-07-15,Faros auxiliares LED,iluminacion,101.18,1
+T-0042,Lucía Alonso Molina,lucia.alonso791@example.net,Valladolid,2024-11-24,Kit de recuperación (eslingas y grilletes),recuperacion,133.40,1
+T-0193,Carlos Ortega Ramírez,carlos.ortega302@example.com  ,Madrid,2026-07-16,Compresor portátil 12V,equipamiento,112.24,1
+T-0194,PABLO MARÍN MOLINA,pablo.marin984@example.com,Madrid,2026-07-27,Barra LED 30 pulgadas,iluminacion,235.50,1
+T-0195,Miguel Medina Pérez,miguel.medina150@example.com,Guadalajara,2026-07-28,Faros auxiliares LED,iluminacion,168.83,0
+T-0196,Paula Gómez,paula.gomez441@example.net,Albacete,2026-07-28,Neumáticos AT 265/70 R16 (juego),neumaticos,751.46,0
+T-0197,NATALIA RAMÍREZ CORTÉS,natalia.ramirez945@example.net,Madrid,2026-07-30,Barra LED 30 pulgadas,iluminacion,237.73,
+T-0198,Julia Ramos Navarro ,JULIA.RAMOS375@EXAMPLE.NET,Guadalajara,2026-08-01,Compresor portátil 12V,equipamiento,127.02,
+T-0199,Raquel Álvarez García,raquel.alvarez832@example.net,Guadalajara,2026-08-03,Kit herramientas de campo,equipamiento,52.22,1
+T-0200,Marcos Castillo Castillo,marcos.castillo581@example.com,Madrid,2026-08-08,Compresor portátil 12V,equipamiento,73.29,1
+T-0201,Álvaro Ramos Romero,alvaro.ramos119@example.org,Madrid,2026-08-12,Amortiguadores reforzados,suspension,333.37,1
+T-0202,Patricia Ramos Moreno,,Madrid,2026-08-13,Portaequipajes de techo,equipamiento,231.52,0
+T-0203,Sergio Romero Torres,sergio.romero172@example.com,Madrid,2026-08-13,Kit suspensión +5 cm,suspension,779.05,1
+T-0204,Andres  Vazquez Vazquez,andres.vazquez563@example.org,Madrid,2026-08-14,Cabrestante eléctrico 9500 lb,recuperacion,422.27,1
+T-0205,Miguel Navarro Medina ,MIGUEL.NAVARRO861@EXAMPLE.COM,Ávila,2026-08-16,Snorkel,equipamiento,160.08,0
+T-0206,Sergio Núñez Blanco,SERGIO.NUNEZ247@EXAMPLE.ORG,Guadalajara,2026-08-17,Kit de recuperación (eslingas y grilletes),recuperacion,132.70,0
+T-0207,LUCÍA  NAVARRO RAMOS,lucia.navarro227@example.net,Ávila,2026-08-20,Neumáticos AT 265/70 R16 (juego),neumaticos,873.88,1
+T-0208,Carmen Marín,carmen.marin608@example.com,Cuenca,2026-08-23,Barra LED 30 pulgadas,iluminacion,155.83,1
+T-0209,Laura Martín Martín,laura.martin400@example.net,Guadalajara,2026-08-25,Portaequipajes de techo,equipamiento,396.52,1
+T-0210,Natalia  Ramírez Cortés,natalia.ramirez945@example.net ,Madrid,2026-08-27,Kit de recuperación (eslingas y grilletes),recuperacion,72.65,0
+T-0211,Patricia Gutiérrez Sánchez,patricia.gutierrez46@example.com  ,Cuenca,2026-08-30,Compresor portátil 12V,equipamiento,100.81,0
+T-0212,Marta Castro Rubio,marta.castro610@example.com,Guadalajara,2026-09-03,Kit de recuperación (eslingas y grilletes),recuperacion,103.95,0
+T-0213,Diego Vázquez Ramos ,Diego.Vazquez158@Example.Net,Valladolid,2026-09-05,Portaequipajes de techo,equipamiento,315.82,0
+T-0214,Sandra Sanz Martín,sandra.sanz904@example.org,Madrid,2026-09-13,Kit herramientas de campo,equipamiento,56.37,1
+T-0215,Álvaro Blanco Moreno,alvaro.blanco354@example.org,Guadalajara,2026-09-18,Compresor portátil 12V,equipamiento,136.97,1
+T-0216,Diego Jiménez Iglesias,diego.jimenez350@example.com,Madrid,2026-09-21,Amortiguadores reforzados,suspension,694.48,1
+T-0217,PAULA  IGLESIAS TORRES,paula.iglesias913@example.com,Ávila,2026-09-26,Cabrestante eléctrico 9500 lb,recuperacion,407.11,1
+T-0218,Lucía López Ortega,lucia.lopez343@example.com,Madrid,2026-09-29,Portaequipajes de techo,equipamiento,376.82,1
+T-0219,Pablo Rubio Núñez,pablo.rubio330@example.net,Cuenca,2026-10-03,Tablas de arena,recuperacion,118.66,1
+T-0220,Diego Medina Garrido,diego.medina965@example.org,Segovia,2026-10-08,Kit herramientas de campo,equipamiento,97.18,0
+T-0221,Adrián Ortega Martínez,ADRIAN.ORTEGA104@EXAMPLE.NET  ,Albacete,2026-10-08,Snorkel,equipamiento,155.29,1
+T-0222,Inés Castro Vázquez,ines.castro53@example.org,Guadalajara,2026-10-12,Compresor portátil 12V,equipamiento,173.05,1
+T-0223,Beatriz Sánchez Muñoz,beatriz.sanchez968@example.com,Guadalajara,2026-10-14,Faros auxiliares LED,iluminacion,152.67,1
+T-0224,Cristina Hernandez Blanco,cristina.hernandez464@example.org,Albacete,2026-10-16,Kit de recuperación (eslingas y grilletes),recuperacion,71.39,0
+T-0225,Hugo Fernández Domínguez ,Hugo.Fernandez906@Example.Com,Madrid,2026-10-17,Faros auxiliares LED,iluminacion,102.79,1
+T-0226,Inés García Blanco ,INES.GARCIA283@EXAMPLE.COM,Madrid,2026-10-20,Kit de recuperación (eslingas y grilletes),recuperacion,111.87,1
+T-0227,Pablo Ramos Gutiérrez,pablo.ramos450@example.net,Madrid,2026-10-22,Neumáticos AT 265/70 R16 (juego),neumaticos,616.70,1
+T-0228,Sergio  Moreno Ruiz,SERGIO.MORENO478@EXAMPLE.COM,Cuenca,2026-10-25,Kit herramientas de campo,equipamiento,50.80,1
+T-0229,Sandra  Gil Medina,sandra.gil648@example.net,Madrid,2026-10-31,Snorkel,equipamiento,177.81,0
+T-0230,Andrés Álvarez Ruiz,andres.alvarez164@example.net  ,Guadalajara,2026-11-03,Kit herramientas de campo,equipamiento,106.36,0
+T-0231,Silvia Ruiz Castro ,SILVIA.RUIZ600@EXAMPLE.NET,Guadalajara,2026-11-03,Faros auxiliares LED,iluminacion,124.36,
+T-0232,LAURA CASTILLO MUÑOZ,laura.castillo922@example.com,Zaragoza,2026-11-05,Neumáticos AT 265/70 R16 (juego),neumaticos,584.87,1
+T-0227,Pablo Ramos Gutiérrez,pablo.ramos450@example.net,Madrid,2026-10-22,Neumáticos AT 265/70 R16 (juego),neumaticos,616.70,1
+T-0233,DIEGO FERNÁNDEZ, diego.fernandez435@example.com  ,Madrid,2026-11-07,Faros auxiliares LED,iluminacion,106.82,1
+T-0234,MIGUEL NAVARRO MEDINA,miguel.navarro861@example.com,Ávila,2026-11-08,Tablas de arena,recuperacion,93.51,0
+T-0235,Carmen Marín Castro,,Ávila,2026-11-16,Barra LED 30 pulgadas,iluminacion,99.46,1
+T-0236,Javier  Domínguez Alonso,javier.dominguez235@example.net,Guadalajara,2026-11-18,Barra LED 30 pulgadas,iluminacion,228.07,1
+T-0237,Julia López Núñez,,Guadalajara,2026-11-21,Tablas de arena,recuperacion,86.48,0
+T-0238,Diego Vazquez Ramos,diego.vazquez158@example.net,Valladolid,2026-11-22,Cabrestante eléctrico 9500 lb,recuperacion,421.67,0
+T-0239,Lucía Marín Cortés , Lucia.Marin80@Example.Com ,Madrid,2026-11-23,Snorkel,equipamiento,189.86,1
+T-0240,Raquel Álvarez García,raquel.alvarez832@example.net,Guadalajara,2026-11-24,Kit herramientas de campo,equipamiento,102.45,1
+T-0241,Teresa Torres Rubio,TERESA.TORRES816@EXAMPLE.ORG,Valladolid,2026-11-24,Neumáticos AT 265/70 R16 (juego),neumaticos,695.69,0
+T-0242,Inés Castro Vázquez,ines.castro53@example.org,Guadalajara,2026-11-25,Tablas de arena,recuperacion,113.68,1
+T-0243,Rafael Iglesias Garrido ,rafael.iglesias897@example.org,Zaragoza,2026-11-25,Faros auxiliares LED,iluminacion,124.70,0

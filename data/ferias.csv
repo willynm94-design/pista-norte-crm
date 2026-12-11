@@ -1,0 +1,130 @@
+lead_id,nombre_completo,movil,ciudad,feria,interes,escaneado_el,acepta_whatsapp
+F-0001,Daniel Marín Garrido,0034625006530,Madrid,Feria 4x4 Madrid 2024,Rutas guiadas,12/10/2024,si
+F-0002,María Ortega Cortés,625-913-890,Madrid,Feria 4x4 Madrid 2024,Suspensión,12/10/2024,si
+F-0003,Elena Sanchez Garrido,+34 796 355 565,Valladolid,Feria 4x4 Madrid 2024,Neumáticos,12/10/2024,si
+F-0004,Elena Molina Martín,(+34) 799813869,Guadalajara,Feria 4x4 Madrid 2024,Cursos de conducción,12/10/2024,si
+F-0005,Óscar  Jiménez Blanco,34652800243,Ávila,Feria 4x4 Madrid 2024,Suspensión,12/10/2024,no
+F-0006,Óscar Torres,+34 639 365 569,Guadalajara,Feria 4x4 Madrid 2024,Cabrestantes,12/10/2024,si
+F-0007,Iván Núñez Gómez,0034799808352,Madrid,Feria 4x4 Madrid 2024,Cabrestantes,12/10/2024,no
+F-0008,RUBÉN MARTÍNEZ,(+34) 775988528,Ávila,Feria 4x4 Madrid 2024,Suspensión,12/10/2024,no
+F-0009,Carlos Garcia Blanco,(+34) 743751495,Valladolid,Feria 4x4 Madrid 2024,Cabrestantes,12/10/2024,no
+F-0010,Diego Jiménez Vázquez,0034670873613,Guadalajara,Feria 4x4 Madrid 2024,Neumáticos,12/10/2024,no
+F-0011,Miguel Cortés Gómez,762 52 00 37,Madrid,Feria 4x4 Madrid 2024,Suspensión,12/10/2024,no
+F-0012,Cristina  Gómez Fernández,0034649575566,Toledo,Feria 4x4 Madrid 2024,Rutas guiadas,12/10/2024,si
+F-0013,NATALIA CASTILLO ALONSO,34632642118,Guadalajara,Feria 4x4 Madrid 2024,Cursos de conducción,12/10/2024,no
+F-0014,BEATRIZ HERNÁNDEZ GIL,762074535,Zaragoza,Feria 4x4 Madrid 2024,Neumáticos,12/10/2024,no
+F-0015,Elena Garrido Vázquez,0034777292416,Zaragoza,Feria 4x4 Madrid 2024,Rutas guiadas,12/10/2024,si
+F-0016,Beatriz Álvarez López,(+34) 614173015,Guadalajara,Feria 4x4 Madrid 2024,Cursos de conducción,12/10/2024,si
+F-0017,JULIA  SANTOS PÉREZ,690-948-605,Madrid,Feria 4x4 Madrid 2024,Suspensión,12/10/2024,si
+F-0018,Raquel Martín Navarro,(+34) 624557209,Ávila,Feria 4x4 Madrid 2024,Rutas guiadas,12/10/2024,si
+F-0019,María Martínez Martín ,34666745370,Madrid,Feria Offroad Madrid 2025,Cursos de conducción,22/03/2025,si
+F-0020,Pablo García Gómez,34677603997,Guadalajara,Feria Offroad Madrid 2025,Neumáticos,22/03/2025,si
+F-0048,Iván Muñoz,708-617-214,Zaragoza,Salón Aventura 4x4 2025,Suspensión,11/10/2025,
+F-0021,Paula Serrano Gutiérrez,(+34) 657763115,Toledo,Feria Offroad Madrid 2025,Cabrestantes,22/03/2025,no
+F-0022,Teresa Muñoz Muñoz,+34 631 967 074,Guadalajara,Feria Offroad Madrid 2025,Neumáticos,22/03/2025,si
+F-0023,Rafael Domínguez Cortés,(+34) 694009492,Madrid,Feria Offroad Madrid 2025,Neumáticos,22/03/2025,no
+F-0024,Miguel Cortés Domínguez,781158560,Toledo,Feria Offroad Madrid 2025,Suspensión,22/03/2025,si
+F-0025,Cristina Ortega Castillo,+34 623 521 706,Toledo,Feria Offroad Madrid 2025,Suspensión,22/03/2025,si
+F-0026,Julia Alonso Garrido,+34 791 589 375,Segovia,Feria Offroad Madrid 2025,Cabrestantes,22/03/2025,
+F-0027,Carlos Torres Jiménez,716-447-153,Madrid,Feria Offroad Madrid 2025,Cursos de conducción,22/03/2025,si
+F-0028,MARÍA ORTEGA CORTÉS,625913890,Madrid,Feria Offroad Madrid 2025,Cursos de conducción,22/03/2025,si
+F-0029,Irene Ramos,(+34) 689998612,Madrid,Feria Offroad Madrid 2025,Cursos de conducción,22/03/2025,no
+F-0030,JAVIER RUIZ DOMÍNGUEZ,656-540-554,Segovia,Feria Offroad Madrid 2025,Neumáticos,22/03/2025,no
+F-0031,Marta Marín Núñez,+34 622 210 497,Albacete,Feria Offroad Madrid 2025,Cursos de conducción,22/03/2025,si
+F-0032,Gonzalo Martín Alonso,+34 713 096 362,Ávila,Feria Offroad Madrid 2025,Rutas guiadas,22/03/2025,
+F-0033,Hugo Sanz López,740485091,Guadalajara,Feria Offroad Madrid 2025,Neumáticos,22/03/2025,no
+F-0034,Raquel Molina Martínez,(+34) 692539597,Segovia,Feria Offroad Madrid 2025,Cursos de conducción,22/03/2025,no
+F-0035,Daniel Santos Jiménez,+34 651 896 023,Zaragoza,Feria Offroad Madrid 2025,Cursos de conducción,22/03/2025,si
+F-0036,Natalia García Marín,0034700879336,Segovia,Feria Offroad Madrid 2025,Neumáticos,22/03/2025,no
+F-0037,Jorge Molina Sánchez,746 50 76 69,Ávila,Feria Offroad Madrid 2025,Suspensión,22/03/2025,si
+F-0038,Marcos Díaz Blanco ,+34 724 019 130,Toledo,Feria Offroad Madrid 2025,Cabrestantes,22/03/2025,si
+F-0039,Marta Pérez,+34 729 795 573,Madrid,Feria Offroad Madrid 2025,Suspensión,22/03/2025,si
+F-0040,Silvia Ruiz Castro,0034630900140,Guadalajara,Feria Offroad Madrid 2025,Neumáticos,22/03/2025,si
+F-0041,Raquel Martín Navarro,34624557209,Ávila,Feria Offroad Madrid 2025,Neumáticos,22/03/2025,si
+F-0042,Marcos Blanco García,0034631274064,Madrid,Feria Offroad Madrid 2025,Neumáticos,22/03/2025,si
+F-0043,Silvia Ruiz Garrido,730-427-720,Guadalajara,Salón Aventura 4x4 2025,Cursos de conducción,11/10/2025,si
+F-0044,María Rubio Álvarez,(+34) 606176675,Madrid,Salón Aventura 4x4 2025,Cabrestantes,11/10/2025,si
+F-0045,Marta Castillo Alonso,(+34) 638795229,Madrid,Salón Aventura 4x4 2025,Neumáticos,11/10/2025,no
+F-0046,Miguel Ortega Molina,640-601-648,Segovia,Salón Aventura 4x4 2025,Rutas guiadas,11/10/2025,si
+F-0047,ALBERTO GUTIÉRREZ RUBIO,718 01 12 08,Madrid,Salón Aventura 4x4 2025,Rutas guiadas,11/10/2025,no
+F-0048,Iván Muñoz,708-617-214,Zaragoza,Salón Aventura 4x4 2025,Suspensión,11/10/2025,
+F-0049,Cristina Torres Medina,0034608562995,Ávila,Salón Aventura 4x4 2025,Cursos de conducción,11/10/2025,si
+F-0050,Jorge Romero Ramírez,700-347-107,Madrid,Salón Aventura 4x4 2025,Suspensión,11/10/2025,si
+F-0051,Rubén Rubio,(+34) 717186170,Madrid,Salón Aventura 4x4 2025,Neumáticos,11/10/2025,no
+F-0052,Javier Fernández Gómez,618-522-136,Ávila,Salón Aventura 4x4 2025,Suspensión,11/10/2025,si
+F-0053,Raquel Molina Martínez,34692539597,Segovia,Salón Aventura 4x4 2025,Neumáticos,11/10/2025,
+F-0054,Marcos Ramírez Martín,767504865,Madrid,Salón Aventura 4x4 2025,Cursos de conducción,11/10/2025,
+F-0055,Iván Vázquez Marín,34611578962,Segovia,Salón Aventura 4x4 2025,Rutas guiadas,11/10/2025,no
+F-0056,IRENE LÓPEZ FERNÁNDEZ,605-951-747,Ávila,Salón Aventura 4x4 2025,Rutas guiadas,11/10/2025,si
+F-0057,Víctor  Alonso Garrido,0034629006026,Guadalajara,Salón Aventura 4x4 2025,Rutas guiadas,11/10/2025,si
+F-0058,Andrés Iglesias Ramírez,713-497-367,Madrid,Salón Aventura 4x4 2025,Cabrestantes,11/10/2025,no
+F-0059,Raquel  Castillo García ,+34 788 411 879,Madrid,Salón Aventura 4x4 2025,Cursos de conducción,11/10/2025,si
+F-0060,Javier Alonso Molina ,+34 668 445 038,Madrid,Salón Aventura 4x4 2025,Cursos de conducción,11/10/2025,no
+F-0061,Hugo  Ramos López,0034797826862,Guadalajara,Salón Aventura 4x4 2025,Neumáticos,11/10/2025,no
+F-0062,Laura Martín Martín,749-775-305,Guadalajara,Salón Aventura 4x4 2025,Neumáticos,11/10/2025,si
+F-0063,Marcos Navarro Jiménez,726352318,Madrid,Feria Offroad Madrid 2026,Suspensión,21/03/2026,si
+F-0064,Sergio Hernández Ramos,+34 660 735 421,Madrid,Feria Offroad Madrid 2026,Neumáticos,21/03/2026,no
+F-0065,Rafael Domínguez Cortés,34694009492,Madrid,Feria Offroad Madrid 2026,Suspensión,21/03/2026,no
+F-0066,Marcos Ortega Castro,793503516,Madrid,Feria Offroad Madrid 2026,Rutas guiadas,21/03/2026,no
+F-0067,María Díaz Vázquez,(+34) 792524573,Madrid,Feria Offroad Madrid 2026,Cabrestantes,21/03/2026,si
+F-0068,Cristina Ramos Ramos,651 05 55 74,Madrid,Feria Offroad Madrid 2026,Suspensión,21/03/2026,si
+F-0069,Laura Sánchez,34619732139,Guadalajara,Feria Offroad Madrid 2026,Neumáticos,21/03/2026,si
+F-0070,Elena Castro Díaz,678 17 59 58,Segovia,Feria Offroad Madrid 2026,Cabrestantes,21/03/2026,
+F-0071,Marcos Gil Muñoz,740-171-095,Madrid,Feria Offroad Madrid 2026,Suspensión,21/03/2026,no
+F-0072,Cristina Díaz Santos,(+34) 647220362,Ávila,Feria Offroad Madrid 2026,Cabrestantes,21/03/2026,
+F-0073,Jorge Álvarez Sanz,734 62 40 18,Cuenca,Feria Offroad Madrid 2026,Cursos de conducción,21/03/2026,si
+F-0074,Marcos Ramírez Martín,767-504-865,Madrid,Feria Offroad Madrid 2026,Rutas guiadas,21/03/2026,si
+F-0075,Patricia Gutiérrez Núñez,620-843-852,Madrid,Feria Offroad Madrid 2026,Neumáticos,21/03/2026,no
+F-0076,Adrián Domínguez Navarro,34736347792,Madrid,Feria Offroad Madrid 2026,Rutas guiadas,21/03/2026,si
+F-0054,Marcos Ramírez Martín,767504865,Madrid,Salón Aventura 4x4 2025,Cursos de conducción,11/10/2025,
+F-0077,Iván Álvarez Romero,0034750872660,Madrid,Feria Offroad Madrid 2026,Neumáticos,21/03/2026,no
+F-0078,ALICIA HERNÁNDEZ PÉREZ,(+34) 689439252,Segovia,Feria Offroad Madrid 2026,Cursos de conducción,21/03/2026,no
+F-0079,SERGIO  VÁZQUEZ RAMOS,626-148-840,Guadalajara,Feria Offroad Madrid 2026,Neumáticos,21/03/2026,no
+F-0080,Diego Munoz Jimenez,784 94 87 51,Ávila,Feria Offroad Madrid 2026,Suspensión,21/03/2026,no
+F-0081,Javier Alonso Molina,+34 668 445 038,Madrid,Feria Offroad Madrid 2026,Rutas guiadas,21/03/2026,
+F-0082,Andrés López,0034623666833,Guadalajara,Feria Offroad Madrid 2026,Neumáticos,21/03/2026,si
+F-0083,Alicia Blanco Lopez,34710333521,Guadalajara,Feria Offroad Madrid 2026,Neumáticos,21/03/2026,no
+F-0084,Marcos  Blanco García,34631274064,Madrid,Feria Offroad Madrid 2026,Cabrestantes,21/03/2026,si
+F-0085,Silvia Ruiz Garrido,730 42 77 20,Guadalajara,Salón Aventura 4x4 2026,Suspensión,10/10/2026,si
+F-0086,Alberto Medina Sanz,34662053454,Segovia,Salón Aventura 4x4 2026,Cabrestantes,10/10/2026,si
+F-0087,Lucía Martínez Ramos,765708529,Guadalajara,Salón Aventura 4x4 2026,Cabrestantes,10/10/2026,si
+F-0005,Óscar  Jiménez Blanco,34652800243,Ávila,Feria 4x4 Madrid 2024,Suspensión,12/10/2024,no
+F-0088,Sergio Garrido Álvarez,(+34) 675814783,Albacete,Salón Aventura 4x4 2026,Neumáticos,10/10/2026,si
+F-0089,ALICIA LÓPEZ ALONSO,+34 664 495 414,Zaragoza,Salón Aventura 4x4 2026,Cabrestantes,10/10/2026,si
+F-0090,Julia Munoz Martinez,(+34) 632832669,Segovia,Salón Aventura 4x4 2026,Suspensión,10/10/2026,si
+F-0091,Iván Rubio Gutiérrez,786-094-629,Segovia,Salón Aventura 4x4 2026,Neumáticos,10/10/2026,no
+F-0092,Iván Muñoz Sanz,708 61 72 14,Zaragoza,Salón Aventura 4x4 2026,Cursos de conducción,10/10/2026,si
+F-0093,Cristina Torres Medina,608 56 29 95,Ávila,Salón Aventura 4x4 2026,Suspensión,10/10/2026,si
+F-0094,Laura Blanco Navarro,0034611659835,Guadalajara,Salón Aventura 4x4 2026,Rutas guiadas,10/10/2026,no
+F-0095,Javier Ruiz Domínguez,+34 656 540 554,Segovia,Salón Aventura 4x4 2026,Cabrestantes,10/10/2026,no
+F-0096,Patricia Rubio,721905271,Segovia,Salón Aventura 4x4 2026,Neumáticos,10/10/2026,si
+F-0097,Iván Pérez,0034740743293,Guadalajara,Salón Aventura 4x4 2026,Cursos de conducción,10/10/2026,si
+F-0098,JORGE NAVARRO RAMOS,0034661081818,Ávila,Salón Aventura 4x4 2026,Rutas guiadas,10/10/2026,si
+F-0099,Álvaro Iglesias Ruiz,634712280,Segovia,Salón Aventura 4x4 2026,Suspensión,10/10/2026,
+F-0100,Beatriz Hernandez,663973275,Madrid,Salón Aventura 4x4 2026,Neumáticos,10/10/2026,si
+F-0101,Julia Blanco Perez,696-533-984,Toledo,Salón Aventura 4x4 2026,Cabrestantes,10/10/2026,si
+F-0102,Óscar Muñoz Garrido ,0034680620332,Valladolid,Salón Aventura 4x4 2026,Cursos de conducción,10/10/2026,si
+F-0103,Daniel Torres Alonso,(+34) 702894028,Toledo,Salón Aventura 4x4 2026,Neumáticos,10/10/2026,no
+F-0104,RAFAEL LÓPEZ ROMERO,700711524,Madrid,Salón Aventura 4x4 2026,Neumáticos,10/10/2026,no
+F-0105,Alberto  García Ramírez,(+34) 797798216,Valladolid,Salón Aventura 4x4 2026,Cursos de conducción,10/10/2026,no
+F-0106,VÍCTOR ALONSO GARRIDO,629006026,Guadalajara,Salón Aventura 4x4 2026,Cursos de conducción,10/10/2026,si
+F-0107,DIEGO ROMERO ,0034783123294,Segovia,Salón Aventura 4x4 2026,Cursos de conducción,10/10/2026,si
+F-0108,Andrés Navarro Moreno ,+34 624 903 199,Madrid,Salón Aventura 4x4 2026,Cabrestantes,10/10/2026,si
+F-0109,ANDRÉS LÓPEZ ROMERO,34623666833,Guadalajara,Salón Aventura 4x4 2026,Neumáticos,10/10/2026,si
+F-0110,Inés Gil Blanco,+34 713 493 272,Zaragoza,Salón Aventura 4x4 2026,Neumáticos,10/10/2026,no
+F-0111,Marta Sánchez Castro,34720630602,Toledo,Salón Aventura 4x4 2026,Cabrestantes,10/10/2026,si
+F-0112,Marcos Medina Medina,747220136,Albacete,Salón Aventura 4x4 2026,Suspensión,10/10/2026,si
+F-0113,Carlos Ortega Ramírez,0034656915175,Madrid,Jornada Puertas Abiertas 2026,Cabrestantes,14/11/2026,si
+F-0114,Nuria Molina Castillo,0034717043556,Albacete,Jornada Puertas Abiertas 2026,Cabrestantes,14/11/2026,no
+F-0115,Marcos Navarro Jiménez,+34 726 352 318,Madrid,Jornada Puertas Abiertas 2026,Cabrestantes,14/11/2026,si
+F-0116,Irene Muñoz Ortega,0034671023932,Madrid,Jornada Puertas Abiertas 2026,Rutas guiadas,14/11/2026,si
+F-0117,Sandra Serrano Alonso,726 60 39 40,Toledo,Jornada Puertas Abiertas 2026,Suspensión,14/11/2026,si
+F-0118,Nuria  Castro Gómez,+34 757 760 973,Madrid,Jornada Puertas Abiertas 2026,Suspensión,14/11/2026,si
+F-0119,ADRIÁN RUIZ VÁZQUEZ ,659-798-043,Madrid,Jornada Puertas Abiertas 2026,Suspensión,14/11/2026,si
+F-0120,Iván Medina Fernández,608620234,Madrid,Jornada Puertas Abiertas 2026,Suspensión,14/11/2026,si
+F-0121,Alberto Pérez Sánchez,(+34) 690930193,Madrid,Jornada Puertas Abiertas 2026,Suspensión,14/11/2026,no
+F-0122,Silvia Castillo Rubio,0034617057202,Madrid,Jornada Puertas Abiertas 2026,Suspensión,14/11/2026,si
+F-0123,Silvia Ramírez Cortés,0034625682107,Madrid,Jornada Puertas Abiertas 2026,Suspensión,14/11/2026,no
+F-0124,Julia Ramos Navarro,34772029272,Guadalajara,Jornada Puertas Abiertas 2026,Rutas guiadas,14/11/2026,si
+F-0125,Alicia Blanco Lopez,710333521,Guadalajara,Jornada Puertas Abiertas 2026,Rutas guiadas,14/11/2026,no
+F-0126,Marta Sánchez Castro ,(+34) 720630602,Toledo,Jornada Puertas Abiertas 2026,Rutas guiadas,14/11/2026,si

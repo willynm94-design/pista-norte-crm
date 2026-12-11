@@ -1,0 +1,442 @@
+inscripcion_id,nombre_completo,email,telefono,ciudad,ruta,vehiculo,fecha_ruta,inscrito_el,precio_eur,acepta_comunicaciones
+R-0001,Jorge Garrido Gómez,,797-802-520,Madrid,Pirineo Aragonés (2 días),Ford Ranger,18/01/2024,31/12/2023,190.00,SI
+R-0002,Gonzalo Santos Romero,gonzalo.santos139@example.com,34771164941,Toledo,Iniciación Sierra de Gredos,Mercedes Clase G,15/13/2026,25/12/2023,65.00,NO
+R-0003,Ruben Vazquez Gomez,ruben.vazquez414@example.org,+34 782 597 348,Madrid,Pirineo Aragonés (2 días),Suzuki Jimny,23/01/2024,03/01/2024,190.00,SI
+R-0004,Nuria Torres Ruiz ,nuria.torres427@example.org,679 42 60 79,Madrid,Ruta nocturna Guadarrama,Nissan Patrol,27/01/2024,08/01/2024,55.00,SI
+R-0005,Daniel Gutiérrez Díaz ,daniel.gutierrez542@example.com,0034731433591,Cuenca,Ruta nocturna Guadarrama,Land Rover Defender,05/02/2024,01/02/2024,55.00,NO
+R-0006,Inés García Blanco ,INES.GARCIA283@EXAMPLE.COM,735 62 83 53,Madrid,Pirineo Aragonés (2 días),Mitsubishi Montero,11/02/2024,27/01/2024,190.00,SI
+R-0007,Inés  Gil Blanco,ines.gil903@example.net,713-493-272,Zaragoza,Alto Tajo,Toyota Land Cruiser,16/02/2024,03/02/2024,90.00,NO
+R-0008,Irene Navarro Martín,irene.navarro314@example.org,(+34) 790853801,Madrid,Serranía de Cuenca,Isuzu D-Max,03/03/2024,17/02/2024,85.00,SI
+R-0009,Natalia Gil Jiménez,natalia.gil974@example.net,(+34) 771327440,Guadalajara,Monegros extremo,Land Rover Defender,03/03/2024,07/02/2024,120.00,NO
+R-0010,Daniel Gutiérrez Díaz,daniel.gutierrez542@example.com,34731433591,Cuenca,Curso de conducción técnica,Land Rover Defender,06/03/2024,26/02/2024,150.00,NO
+R-0011,Diego Ruiz Serrano,diego.ruiz744@example.org,(+34) 790898233,Cuenca,Curso de conducción técnica,Jeep Wrangler,07/03/2024,20/02/2024,150.00,SI
+R-0012,Natalia Ramírez Cortés,Natalia.Ramirez945@Example.Net,(+34) 670487418,Madrid,Serranía de Cuenca,Mitsubishi Montero,19/03/2024,03/03/2024,85.00,
+R-0013,720599728,ines.lopez989@example.org,+34 720 599 728,Madrid,Alto Tajo,Mercedes Clase G,20/03/2024,14/03/2024,90.00,
+R-0014,Lucía Torres Ruiz,lucia.torres414@example.org,+34 616 269 583,Toledo,Pirineo Aragonés (2 días),Isuzu D-Max,29/03/2024,07/03/2024,190.00,NO
+R-0015,Rafael  Ramos Romero,Rafael.Ramos584@Example.Net,763-493-887,Madrid,Curso de conducción técnica,Ford Ranger,29/03/2024,26/03/2024,150.00,SI
+R-0016,Marcos Ramos Alonso,marcos.ramos811@example.org,656 70 90 48,Valladolid,Ruta nocturna Guadarrama,Toyota Land Cruiser,15/04/2024,03/04/2024,55.00,SI
+R-0017,Paula Iglesias Torres,paula.iglesias913@example.com,662 81 91 98,Ávila,Alto Tajo,Isuzu D-Max,20/04/2024,21/03/2024,90.00,NO
+R-0018,Iván Santos Vázquez ,ivan.santos826@example.org,0034741586627,Madrid,Ruta nocturna Guadarrama,Suzuki Jimny,21/04/2024,14/04/2024,55.00,SI
+R-0029,Carmen Cortés Santos,carmen.cortes183@example.com,(+34) 633702718,Segovia,Serranía de Cuenca,Nissan Patrol,19/06/2024,27/05/2024,85.00,NO
+R-0019,Iván Jiménez Moreno,ivan.jimenez408@example.org,760 26 83 75,Guadalajara,Pirineo Aragonés (2 días),Mercedes Clase G,03/05/2024,22/04/2024,190.00,SI
+R-0020,Carmen Cortés Santos,carmen.cortes183@example.com,0034633702718,Segovia,Curso de conducción técnica,Nissan Patrol,06/05/2024,16/04/2024,150.00,SI
+R-0021,Nuria Muñoz Pérez, nuria.munoz863@example.com ,728 87 14 15,Cuenca,Curso de conducción técnica,Nissan Patrol,10/05/2024,16/04/2024,150.00,SI
+R-0022,ALICIA ÁLVAREZ JIMÉNEZ,alicia.alvarez441@example.org,+34 752 743 680,Guadalajara,Iniciación Sierra de Gredos,Land Rover Defender,11/05/2024,01/05/2024,65.00,SI
+R-0023,Julia Ramírez Ramos,julia.ramirez91@example.org,(+34) 780788203,Zaragoza,Iniciación Sierra de Gredos,Ford Ranger,24/05/2024,17/05/2024,65.00,SI
+R-0024,CARMEN CORTÉS,carmen.cortes183@example.com,633702718,Segovia,Pirineo Aragonés (2 días),Nissan Patrol,25/05/2024,04/05/2024,190.00,SI
+R-0025,Víctor  Cortés,victor.cortes998@example.org,636-506-132,Madrid,Pirineo Aragonés (2 días),Mercedes Clase G,26/05/2024,27/04/2024,190.00,SI
+R-0026,Natalia Ramírez Cortés,natalia.ramirez945@example.net,670-487-418,Madrid,Alto Tajo,Mitsubishi Montero,29/05/2024,08/05/2024,90.00,SI
+R-0027,MARCOS TORRES GUTIÉRREZ,marcos.torres959@example.org,34783768917,Segovia,Curso de conducción técnica,Ford Ranger,08/06/2024,02/06/2024,150.00,NO
+R-0028,RAQUEL MARTÍN MOLINA,raquel.martin725@example.org,(+34) 779214153,Guadalajara,Pirineo Aragonés (2 días),Jeep Wrangler,15/06/2024,27/05/2024,190.00,SI
+R-0029,Carmen Cortés Santos,carmen.cortes183@example.com,(+34) 633702718,Segovia,Serranía de Cuenca,Nissan Patrol,19/06/2024,27/05/2024,85.00,NO
+R-0030,CRISTINA NÚÑEZ,cristina.nunez331@example.com,719047087,Segovia,Serranía de Cuenca,Nissan Patrol,22/06/2024,01/06/2024,85.00,NO
+R-0031,Miguel Navarro Medina, miguel.navarro861@example.com ,+34 649 771 214,Ávila,Serranía de Cuenca,Suzuki Jimny,29/06/2024,28/06/2024,85.00,NO
+R-0032,Andrés Navarro Moreno ,andres.navarro564@example.org,+34 624 903 199,Madrid,Iniciación Sierra de Gredos,Ford Ranger,29/06/2024,26/06/2024,65.00,SI
+R-0033,Rafael Hernández Iglesias,rafael.hernandez40@example.com,0034782201805,Madrid,Iniciación Sierra de Gredos,Mitsubishi Montero,05/07/2024,03/07/2024,65.00,SI
+R-0034,IRENE LÓPEZ FERNÁNDEZ,irene.lopez381@example.com,0034605951747,Ávila,Monegros extremo,Land Rover Defender,06/07/2024,24/06/2024,120.00,NO
+R-0035,Julia  Ramos Navarro,julia.ramos375@example.net,34772029272,Guadalajara,Serranía de Cuenca,Mercedes Clase G,08/07/2024,26/06/2024,85.00,SI
+R-0036,Inés Núñez Iglesias ,ines.nunez658@example.net,642163111,Madrid,Ruta nocturna Guadarrama,Isuzu D-Max,15/07/2024,08/07/2024,55.00,
+R-0037,Gonzalo Santos Romero,gonzalo92.trabajo@example.com,+34 771 164 941,Toledo,Alto Tajo,Mercedes Clase G,23/07/2024,09/07/2024,90.00,NO
+R-0038,Marcos Torres Gutiérrez,MARCOS.TORRES959@EXAMPLE.ORG,783768917,Segovia,Iniciación Sierra de Gredos,Ford Ranger,25/07/2024,16/07/2024,65.00,NO
+R-0039,SANDRA  GIL RUBIO,Sandra.Gil159@Example.Net,+34 615 725 524,Madrid,Serranía de Cuenca,Dacia Duster 4x4,10/08/2024,15/07/2024,85.00,NO
+R-0040,Elena Domínguez Garrido,elena.dominguez223@example.org,+34 736 674 714,Segovia,Iniciación Sierra de Gredos,Land Rover Defender,26/08/2024,24/08/2024,65.00,SI
+R-0041,Diego  Muñoz Jiménez,diego.munoz401@example.com  ,+34 784 948 751,Ávila,Pirineo Aragonés (2 días),Nissan Patrol,27/08/2024,04/08/2024,190.00,
+R-0042,Daniel Marín Martínez,daniel.marin563@example.net,785 31 62 44,Cuenca,Serranía de Cuenca,Mercedes Clase G,11/09/2024,16/08/2024,85.00,SI
+R-0043,SILVIA  RAMÍREZ CORTÉS,Silvia.Ramirez825@Example.Org ,0034625682107,Madrid,Pirineo Aragonés (2 días),Toyota Land Cruiser,14/09/2024,01/09/2024,190.00,SI
+R-0044,Silvia Gil,silvia.gil880@example.org,725284561,Cuenca,Curso de conducción técnica,Ford Ranger,24/09/2024,01/09/2024,150.00,NO
+R-0045,Carmen Vázquez Rubio,carmen.vazquez343@example.net,+34 670 730 809,Madrid,Ruta nocturna Guadarrama,Dacia Duster 4x4,25/09/2024,31/08/2024,55.00,SI
+R-0046,Carlos Martínez,carlos.martinez592@example.org,34644214313,Guadalajara,Ruta nocturna Guadarrama,Mercedes Clase G,26/09/2024,20/09/2024,55.00,NO
+R-0047,Inés Gil Blanco,INES.GIL903@EXAMPLE.NET,(+34) 713493272,Zaragoza,Serranía de Cuenca,Toyota Land Cruiser,27/09/2024,03/09/2024,85.00,NO
+R-0048,Patricia Gil Álvarez,Patricia.Gil585@Example.Org,735 57 78 79,Guadalajara,Monegros extremo,Land Rover Defender,01/10/2024,20/09/2024,120.00,SI
+R-0049,Diego Ramírez Alonso,diego.ramirez239@example.net,61234,Madrid,Ruta nocturna Guadarrama,Dacia Duster 4x4,06/10/2024,24/09/2024,55.00,NO
+R-0050,Julia Romero López,julia.romero93@example.com,0034770812977,Madrid,Iniciación Sierra de Gredos,Mitsubishi Montero,18/10/2024,15/10/2024,65.00,SI
+R-0051,Paula Molina Medina,paula.molina689@example.com,757-178-472,Segovia,Ruta nocturna Guadarrama,Mercedes Clase G,24/10/2024,10/10/2024,55.00,NO
+R-0052,Paula García Ramos,paula.garcia843@example.net,0034702145842,Madrid,Curso de conducción técnica,Toyota Land Cruiser,24/10/2024,16/10/2024,150.00,SI
+R-0053,Diego Gómez Ramos,diego.gomez872@example.com,651-148-294,Madrid,Serranía de Cuenca,Dacia Duster 4x4,25/10/2024,25/09/2024,85.00,NO
+R-0054,Alicia Gómez Medina,alicia.gomez824@example.org,0034610761770,Segovia,Ruta nocturna Guadarrama,Mercedes Clase G,03/11/2024,31/10/2024,55.00,SI
+R-0055,Elena Domínguez Sanz,elena.dominguez984@example.net,639-986-987,Zaragoza,Curso de conducción técnica,Mercedes Clase G,05/11/2024,07/10/2024,150.00,SI
+R-0144,Sandra Navarro Molina,sandra.navarro850@example.org,0034731665398,Albacete,Iniciación Sierra de Gredos,Isuzu D-Max,24/09/2025,18/09/2025,65.00,NO
+R-0056,Iván Marín Rubio,ivan.marin691@example.com,34637436630,Guadalajara,Alto Tajo,Jeep Wrangler,05/11/2024,19/10/2024,90.00,SI
+R-0057,Natalia Castillo Alonso,,(+34) 632642118,Guadalajara,Monegros extremo,Mitsubishi Montero,12/11/2024,20/10/2024,120.00,NO
+R-0058,Julia  Moreno Hernández,julia.moreno930@example.org,784526309,Ávila,Monegros extremo,Ford Ranger,13/11/2024,21/10/2024,120.00,SI
+R-0059,Iván  Moreno Hernández,ivan.moreno703@example.net,762 25 25 62,Cuenca,Iniciación Sierra de Gredos,Mitsubishi Montero,22/11/2024,13/11/2024,65.00,SI
+R-0060,Marta Pérez Ruiz,marta.perez327@example.org,729795573,Madrid,Iniciación Sierra de Gredos,Nissan Patrol,29/11/2024,15/11/2024,65.00,SI
+R-0061,Carmen García,CARMEN.GARCIA582@EXAMPLE.NET,+34 725 996 775,Madrid,Curso de conducción técnica,Toyota Land Cruiser,05/12/2024,08/11/2024,150.00,NO
+R-0062,Beatriz Martinez Torres,Beatriz.Martinez604@Example.Com  ,637-906-660,Guadalajara,Curso de conducción técnica,Toyota Land Cruiser,05/12/2024,29/11/2024,150.00,SI
+R-0063,Sergio Núñez García,Sergio.Nunez325@Example.Net,718613406,Albacete,Serranía de Cuenca,Mitsubishi Montero,06/12/2024,21/11/2024,85.00,SI
+R-0064,María Molina Moreno,maria.molina908@example.net,0034717112433,Toledo,Iniciación Sierra de Gredos,Nissan Patrol,10/12/2024,02/12/2024,65.00,SI
+R-0065,BEATRIZ HERNÁNDEZ GIL, BEATRIZ.HERNANDEZ162@EXAMPLE.COM ,+34 762 074 535,Zaragoza,Iniciación Sierra de Gredos,Dacia Duster 4x4,15/12/2024,27/11/2024,65.00,NO
+R-0066,Rafael Lopez,RAFAEL.LOPEZ854@EXAMPLE.COM ,(+34) 700711524,Madrid,Serranía de Cuenca,Jeep Wrangler,17/12/2024,12/12/2024,85.00,SI
+R-0067,IVÁN SERRANO ÁLVAREZ,ivan.serrano898@example.net,721362958,Toledo,Pirineo Aragonés (2 días),Land Rover Defender,23/12/2024,13/12/2024,190.00,NO
+R-0068,Elena Gutiérrez Martín,,+34 635 953 494,Madrid,Alto Tajo,Jeep Wrangler,28/12/2024,12/12/2024,90.00,NO
+R-0069,Víctor Cortés Castillo,victor.cortes998@example.org,34636506132,Madrid,Iniciación Sierra de Gredos,Mercedes Clase G,30/12/2024,19/12/2024,65.00,SI
+R-0070,Adrián Domínguez Romero ,adrian.dominguez759@example.net,781342172,Madrid,Serranía de Cuenca,Land Rover Defender,31/12/2024,16/12/2024,85.00,NO
+R-0071,Inés  Blanco Sánchez,ines.blanco951@example.com,+34 601 954 446,Madrid,Pirineo Aragonés (2 días),Mitsubishi Montero,05/01/2025,21/12/2024,190.00,SI
+R-0072,Alicia Hernández ,alicia.hernandez716@example.org,34689439252,Segovia,Curso de conducción técnica,Land Rover Defender,09/01/2025,03/01/2025,150.00,SI
+R-0073,Paula Serrano Domínguez,paula.serrano190@example.com,(+34) 735569632,Segovia,Curso de conducción técnica,Isuzu D-Max,11/01/2025,22/12/2024,150.00,NO
+R-0074,Adrian Fernandez Lopez,adrian.fernandez776@example.com,0034652473573,Toledo,Pirineo Aragonés (2 días),Land Rover Defender,16/01/2025,28/12/2024,190.00,SI
+R-0075,Marcos Cortés Garrido,MARCOS.CORTES193@EXAMPLE.NET,683271745,Madrid,Ruta nocturna Guadarrama,Jeep Wrangler,16/01/2025,08/01/2025,55.00,SI
+R-0076,TERESA FERNÁNDEZ MOLINA,,(+34) 692263879,Segovia,Serranía de Cuenca,Suzuki Jimny,17/01/2025,19/12/2024,85.00,SI
+R-0077,Miguel Blanco Cortés,miguel.blanco170@example.com,713 83 12 94,Ávila,Monegros extremo,Nissan Patrol,19/01/2025,31/12/2024,120.00,SI
+R-0078,Jorge Rubio López,jorge.rubio627@example.com,0034617570601,Toledo,Curso de conducción técnica,Isuzu D-Max,19/01/2025,31/12/2024,150.00,SI
+R-0079,CRISTINA HERNÁNDEZ BLANCO,,+34 731 211 119,Albacete,Iniciación Sierra de Gredos,Suzuki Jimny,19/01/2025,21/12/2024,65.00,NO
+R-0080,Carlos Castillo Medina,carlos.castillo681@example.org,615 43 16 10,Madrid,Iniciación Sierra de Gredos,Toyota Land Cruiser,23/01/2025,27/12/2024,65.00,SI
+R-0081,Teresa Pérez Castro,Teresa.Perez701@Example.Net,+34 623 283 856,Guadalajara,Alto Tajo,Suzuki Jimny,24/01/2025,12/01/2025,90.00,SI
+R-0082,673197967,Daniel.Lopez265@Example.Net,673197967,Cuenca,Monegros extremo,Toyota Land Cruiser,26/01/2025,10/01/2025,120.00,SI
+R-0083,Sergio Martínez Gil,SERGIO.MARTINEZ159@EXAMPLE.NET,0034759460551,Cuenca,Serranía de Cuenca,Land Rover Defender,29/01/2025,27/01/2025,85.00,SI
+R-0084,Patricia Castillo Vázquez,patricia.castillo219@example.org,34627465501,Madrid,Alto Tajo,Mitsubishi Montero,03/02/2025,28/01/2025,90.00,SI
+R-0085,Andrés  Vázquez Vázquez ,ANDRES.VAZQUEZ563@EXAMPLE.ORG,+34 792 311 974,Madrid,Pirineo Aragonés (2 días),Jeep Wrangler,07/02/2025,15/01/2025,190.00,SI
+R-0086,INÉS MARÍN NÚÑEZ,ines.marin990@example.com,738-581-762,Guadalajara,Ruta nocturna Guadarrama,Suzuki Jimny,18/02/2025,06/02/2025,55.00,NO
+R-0087,Elena Núñez Iglesias,elena.nunez612@example.net,704 15 17 80,Madrid,Iniciación Sierra de Gredos,Land Rover Defender,01/03/2025,24/02/2025,65.00,SI
+R-0088,Iván Vázquez Marín, ivan.vazquez994@example.net  ,611 57 89 62,Segovia,Monegros extremo,Land Rover Defender,05/03/2025,21/02/2025,120.00,SI
+R-0089,Carmen Ramírez Ramírez,carmen.ramirez980@example.com,797367666,Albacete,Iniciación Sierra de Gredos,Mercedes Clase G,07/03/2025,02/03/2025,65.00,SI
+R-0090,Marcos  Díaz López,,(+34) 788327163,Madrid,Ruta nocturna Guadarrama,Isuzu D-Max,10/03/2025,14/02/2025,55.00,SI
+R-0091,ALICIA RUIZ CASTRO, alicia.ruiz592@example.net  ,+34 750 610 485,Madrid,Curso de conducción técnica,Jeep Wrangler,10/03/2025,12/02/2025,150.00,NO
+R-0092,Iván Álvarez Romero ,ivan.alvarez280@example.com,+34 750 872 660,Madrid,Monegros extremo,Land Rover Defender,19/03/2025,27/02/2025,120.00,
+R-0093,Óscar Ruiz Blanco,oscar.ruiz31@example.org,(+34) 688589383,Madrid,Pirineo Aragonés (2 días),Isuzu D-Max,20/03/2025,16/03/2025,190.00,SI
+R-0094,Alvaro Iglesias Munoz,ALVARO.IGLESIAS793@EXAMPLE.COM,34746237467,Toledo,Ruta nocturna Guadarrama,Mitsubishi Montero,24/03/2025,05/03/2025,55.00,SI
+R-0095,Patricia Martínez Gil,patricia.martinez358@example.com,796-570-960,Guadalajara,Iniciación Sierra de Gredos,Ford Ranger,07/04/2025,05/04/2025,65.00,SI
+R-0096,Lucía Torres Ruiz,lucia.torres414@example.org,(+34) 616269583,Toledo,Curso de conducción técnica,Isuzu D-Max,12/04/2025,31/03/2025,150.00,NO
+R-0097,Oscar Serrano Fernandez,Oscar.Serrano510@Example.Net,+34 741 820 127,Guadalajara,Curso de conducción técnica,Land Rover Defender,12/04/2025,05/04/2025,150.00,SI
+R-0098,Daniel Diaz Moreno,daniel.diaz353@example.net,+34 790 551 219,Madrid,Ruta nocturna Guadarrama,Mercedes Clase G,14/04/2025,20/03/2025,55.00,NO
+R-0099,Carlos  Serrano Domínguez,carlos.serrano632@example.com,34761584645,Madrid,Iniciación Sierra de Gredos,Ford Ranger,19/04/2025,26/03/2025,65.00,NO
+R-0100,IVÁN FERNÁNDEZ RUBIO,ivan.fernandez544@example.com  ,621 39 33 92,Madrid,Pirineo Aragonés (2 días),Suzuki Jimny,22/04/2025,15/04/2025,190.00,NO
+R-0101,Andrés Vázquez Vázquez,andres.vazquez563@example.org,0034792311974,Madrid,Alto Tajo,Jeep Wrangler,23/04/2025,31/03/2025,90.00,SI
+R-0102,Sandra Gil Medina ,sandra.gil648@example.net,758-845-457,Madrid,Serranía de Cuenca,Mercedes Clase G,29/04/2025,22/04/2025,85.00,NO
+R-0103,Natalia  Ramírez Cortés,natalia.ramirez945@example.net,+34 670 487 418,Madrid,Curso de conducción técnica,Mitsubishi Montero,04/05/2025,08/04/2025,150.00,SI
+R-0104,Diego Romero ,diego.romero440@example.org,34783123294,Segovia,Serranía de Cuenca,Dacia Duster 4x4,05/05/2025,17/04/2025,85.00,
+R-0105,BEATRIZ MARTÍN PÉREZ,beatriz.martin20@example.net,0034753125978,Ávila,Pirineo Aragonés (2 días),Isuzu D-Max,06/05/2025,28/04/2025,190.00,NO
+R-0106,María  Navarro Cortés, maria.navarro628@example.org  ,614237336,Zaragoza,Curso de conducción técnica,Mercedes Clase G,08/05/2025,01/05/2025,150.00,SI
+R-0166,Hugo Castro Santos,Hugo.Castro872@Example.Com,727-495-118,Ávila,Curso de conducción técnica,Isuzu D-Max,23/10/2025,11/10/2025,150.00,NO
+R-0107,Sergio Núñez García,sergio.nunez325@example.net,0034718613406,Albacete,Pirineo Aragonés (2 días),Mitsubishi Montero,10/05/2025,29/04/2025,190.00,SI
+R-0108,Óscar Garrido Marín,oscar.garrido968@example.net,+34 760 553 848,Cuenca,Alto Tajo,Mitsubishi Montero,21/05/2025,10/05/2025,90.00,NO
+R-0109,Daniel Garrido Vázquez,,690-431-634,Albacete,Ruta nocturna Guadarrama,Isuzu D-Max,25/05/2025,29/04/2025,55.00,NO
+R-0110,Silvia Rubio Sánchez ,silvia.rubio941@example.net,000000000,Ávila,Iniciación Sierra de Gredos,Toyota Land Cruiser,26/05/2025,10/05/2025,65.00,NO
+R-0111,Pablo Blanco Iglesias,pablo.blanco344@example.org,(+34) 647448059,Guadalajara,Iniciación Sierra de Gredos,Isuzu D-Max,01/06/2025,30/05/2025,65.00,SI
+R-0112,Javier Medina Romero,JAVIER.MEDINA926@EXAMPLE.NET,(+34) 779996195,Madrid,Monegros extremo,Toyota Land Cruiser,01/06/2025,29/05/2025,120.00,
+R-0239,Adrián Ortega Martínez,ADRIAN.ORTEGA104@EXAMPLE.NET ,(+34) 793199607,Albacete,Iniciación Sierra de Gredos,Jeep Wrangler,05/02/2026,14/01/2026,65.00,SI
+R-0113,BEATRIZ MARÍN MOLINA, BEATRIZ.MARIN257@EXAMPLE.NET  ,34768312031,Albacete,Serranía de Cuenca,Jeep Wrangler,06/06/2025,22/05/2025,85.00,NO
+R-0114,ÁLVARO RUBIO MARTÍNEZ,alvaro.rubio308@example.com,614-304-907,Guadalajara,Iniciación Sierra de Gredos,Nissan Patrol,07/06/2025,16/05/2025,65.00,NO
+R-0115,Paula Ramos Romero,PAULA.RAMOS643@EXAMPLE.NET,34610254909,Madrid,Serranía de Cuenca,Nissan Patrol,18/06/2025,13/06/2025,85.00,NO
+R-0116,Julia Pérez Díaz,julia.perez576@example.com,0034758500370,Madrid,Monegros extremo,Dacia Duster 4x4,20/06/2025,16/06/2025,120.00,NO
+R-0117,Paula Gil Gómez, paula.gil209@example.net  ,727 01 07 98,Madrid,Iniciación Sierra de Gredos,Isuzu D-Max,21/06/2025,10/06/2025,65.00,NO
+R-0118,Miguel Navarro Pérez,Miguel.Navarro437@Example.Net,0034629486628,Madrid,Serranía de Cuenca,Ford Ranger,04/07/2025,25/06/2025,85.00,SI
+R-0119,Alberto Torres Ruiz,alberto.torres656@example.com,642 62 83 70,Albacete,Monegros extremo,Mitsubishi Montero,09/07/2025,20/06/2025,120.00,SI
+R-0120,Víctor Gil Alonso,victor.gil866@example.org,0034654864390,Segovia,Ruta nocturna Guadarrama,Nissan Patrol,17/07/2025,10/07/2025,55.00,NO
+R-0121,Marcos Diaz Blanco ,marcos.diaz334@example.net ,724019130,Toledo,Ruta nocturna Guadarrama,Nissan Patrol,17/07/2025,05/07/2025,55.00,SI
+R-0122,Andres Fernandez Iglesias, andres.fernandez146@example.com  ,0034713521222,Madrid,Curso de conducción técnica,Dacia Duster 4x4,20/07/2025,13/07/2025,150.00,NO
+R-0123,Alberto García Ramírez,ALBERTO.GARCIA103@EXAMPLE.COM,34797798216,Valladolid,Serranía de Cuenca,Ford Ranger,21/07/2025,06/07/2025,85.00,NO
+R-0124,Marta Cortés Iglesias,marta.cortes221@example.org,779 31 86 03,Madrid,Monegros extremo,Toyota Land Cruiser,29/07/2025,04/07/2025,120.00,NO
+R-0125,Elena Vázquez Serrano, elena.vazquez672@example.org ,34796156795,Zaragoza,Alto Tajo,Ford Ranger,13/08/2025,01/08/2025,90.00,SI
+R-0126,Julia Blanco Pérez,JULIA.BLANCO197@EXAMPLE.COM,+34 696 533 984,Toledo,Curso de conducción técnica,Mitsubishi Montero,18/08/2025,17/08/2025,150.00,SI
+R-0127,Álvaro Serrano Gil,alvaro.serrano719@example.net  ,1234567,Guadalajara,Iniciación Sierra de Gredos,Jeep Wrangler,20/08/2025,07/08/2025,65.00,SI
+R-0128,Julia Núñez Castro,julia.nunez429@example.net,+34 739 711 009,Cuenca,Ruta nocturna Guadarrama,Isuzu D-Max,01/09/2025,04/08/2025,55.00,NO
+R-0129,Carmen García Gutiérrez,carmen.garcia582@example.net,34725996775,Madrid,Serranía de Cuenca,Toyota Land Cruiser,06/09/2025,09/08/2025,85.00,NO
+R-0130,Nuria Moreno,NURIA.MORENO658@EXAMPLE.ORG,+34 632 019 172,Madrid,Serranía de Cuenca,Isuzu D-Max,06/09/2025,10/08/2025,85.00,SI
+R-0131,Silvia Gil Iglesias,silvia.gil880@example.org,(+34) 725284561,Cuenca,Iniciación Sierra de Gredos,Ford Ranger,08/09/2025,04/09/2025,65.00,NO
+R-0132,Victor Cortes Castillo,victor.cortes998@example.org,+34 636 506 132,Madrid,Monegros extremo,Mercedes Clase G,10/09/2025,16/08/2025,120.00,SI
+R-0133,Víctor Núñez Pérez,victor.nunez47@example.net  ,608 10 23 20,Albacete,Monegros extremo,Land Rover Defender,12/09/2025,27/08/2025,120.00,SI
+R-0134,Carmen Muñoz Rubio,carmen.munoz208@example.net,658-829-696,Segovia,Ruta nocturna Guadarrama,Ford Ranger,15/09/2025,22/08/2025,55.00,SI
+R-0135,Nuria Ramos Castillo,nuria.ramos673@example.net,706 92 56 66,Madrid,Monegros extremo,Ford Ranger,17/09/2025,30/08/2025,120.00,NO
+R-0136,Laura Fernández Molina,laura.fernandez486@example.net,0034690727615,Madrid,Monegros extremo,Jeep Wrangler,17/09/2025,29/08/2025,120.00,SI
+R-0137,María Blanco,maria.blanco448@example.net,648-836-152,Madrid,Ruta nocturna Guadarrama,Suzuki Jimny,18/09/2025,09/09/2025,55.00,NO
+R-0138,CARMEN VÁZQUEZ RUBIO,carmen.vazquez343@example.net,(+34) 670730809,Madrid,Curso de conducción técnica,Dacia Duster 4x4,19/09/2025,04/09/2025,150.00,SI
+R-0139,Laura Serrano Núñez,laura.serrano207@example.net,768162104,Cuenca,Serranía de Cuenca,Nissan Patrol,19/09/2025,30/08/2025,85.00,SI
+R-0140,MIGUEL NÚÑEZ TORRES,miguel.nunez504@example.net,34688957555,Madrid,Curso de conducción técnica,Nissan Patrol,20/09/2025,08/09/2025,150.00,NO
+R-0154,Diego Romero Gómez ,Diego.Romero440@Example.Org,783-123-294,Segovia,Serranía de Cuenca,Dacia Duster 4x4,05/10/2025,12/09/2025,85.00,SI
+R-0141,Natalia Ramirez, natalia.ramirez945@example.net ,670 48 74 18,Madrid,Pirineo Aragonés (2 días),Mitsubishi Montero,20/09/2025,01/09/2025,190.00,NO
+R-0142,Javier Alonso Molina,javier.alonso931@example.com,(+34) 668445038,Madrid,Ruta nocturna Guadarrama,Jeep Wrangler,23/09/2025,31/08/2025,55.00,SI
+R-0143,Natalia Vázquez Martín,natalia.vazquez337@example.org,742843528,Madrid,Pirineo Aragonés (2 días),Jeep Wrangler,24/09/2025,01/09/2025,190.00,
+R-0144,Sandra Navarro Molina,sandra.navarro850@example.org,0034731665398,Albacete,Iniciación Sierra de Gredos,Isuzu D-Max,24/09/2025,18/09/2025,65.00,NO
+R-0145,Carlos Martínez Hernández,carlos.martinez592@example.org,34644214313,Guadalajara,Alto Tajo,Mercedes Clase G,25/09/2025,12/09/2025,90.00,
+R-0146,Pablo Molina,pablo.molina84@example.com,34616844558,Guadalajara,Alto Tajo,Nissan Patrol,25/09/2025,22/09/2025,90.00,NO
+R-0147,Gonzalo  Blanco Gutierrez,GONZALO.BLANCO372@EXAMPLE.NET,638525849,Guadalajara,Pirineo Aragonés (2 días),Jeep Wrangler,26/09/2025,31/08/2025,190.00,NO
+R-0148,Daniel Romero Castillo ,daniel.romero135@example.org,0034710747692,Zaragoza,Alto Tajo,Mercedes Clase G,26/09/2025,23/09/2025,90.00,NO
+R-0149,María Navarro Cortés,maria.navarro628@example.org,614237336,Zaragoza,Alto Tajo,Mercedes Clase G,27/09/2025,23/09/2025,90.00,NO
+R-0150,Víctor Moreno Sánchez, victor.moreno449@example.org ,698409937,Zaragoza,Serranía de Cuenca,Mercedes Clase G,28/09/2025,06/09/2025,85.00,SI
+R-0151,Alicia Ruiz Castro,Alicia.Ruiz592@Example.Net,0034750610485,Madrid,Ruta nocturna Guadarrama,Jeep Wrangler,01/10/2025,19/09/2025,55.00,NO
+R-0152,Irene  Navarro Martín,irene.navarro314@example.org,+34 790 853 801,Madrid,Alto Tajo,Isuzu D-Max,03/10/2025,03/09/2025,90.00,NO
+R-0153,Carmen Núñez Fernández,Carmen.Nunez687@Example.Net,742300487,Segovia,Pirineo Aragonés (2 días),Jeep Wrangler,05/10/2025,13/09/2025,190.00,NO
+R-0154,Diego Romero Gómez ,Diego.Romero440@Example.Org,783-123-294,Segovia,Serranía de Cuenca,Dacia Duster 4x4,05/10/2025,12/09/2025,85.00,SI
+R-0155,Gonzalo Marín Serrano,gonzalo.marin948@example.net,769-788-093,Madrid,Monegros extremo,Toyota Land Cruiser,06/10/2025,13/09/2025,120.00,NO
+R-0156,Álvaro Moreno Núñez,alvaro.moreno21@example.com,730514786,Guadalajara,Pirineo Aragonés (2 días),Dacia Duster 4x4,07/10/2025,10/09/2025,190.00,NO
+R-0157,Natalia Marín Jiménez,NATALIA.MARIN582@EXAMPLE.NET,34756898329,Valladolid,Ruta nocturna Guadarrama,Suzuki Jimny,08/10/2025,21/09/2025,55.00,
+R-0158,Raquel Sanz Ortega,raquel.sanz958@example.net,0034668771099,Toledo,Pirineo Aragonés (2 días),Jeep Wrangler,09/10/2025,16/09/2025,190.00,SI
+R-0159,Laura Ortega López,laura.ortega786@example.net,661387303,Segovia,Iniciación Sierra de Gredos,Mitsubishi Montero,09/10/2025,17/09/2025,65.00,SI
+R-0160,Silvia Gil Iglesias,Silvia.Gil880@Example.Org,725284561,Cuenca,Monegros extremo,Ford Ranger,12/10/2025,28/09/2025,120.00,NO
+R-0161,RAFAEL LÓPEZ ROMERO,rafael.lopez854@example.com,700-711-524,Madrid,Pirineo Aragonés (2 días),Jeep Wrangler,14/10/2025,26/09/2025,190.00,SI
+R-0162,Alberto Santos Gil,alberto.santos163@example.net,607-425-657,Zaragoza,Curso de conducción técnica,Dacia Duster 4x4,20/10/2025,20/09/2025,150.00,
+R-0163,Álvaro Martín Pérez ,alvaro.martin372@example.net,+34 612 363 608,Madrid,Ruta nocturna Guadarrama,Jeep Wrangler,21/10/2025,30/09/2025,55.00,SI
+R-0252,Álvaro Domínguez Castro ,alvaro.dominguez493@example.com,34766248633,Madrid,Serranía de Cuenca,Suzuki Jimny,01/03/2026,26/02/2026,85.00,SI
+R-0164,Paula García Ramos,paula31.trabajo@example.org,0034702145842,Madrid,Curso de conducción técnica,Toyota Land Cruiser,22/10/2025,13/10/2025,150.00,SI
+R-0165,Diego Gómez Ramos,Diego.Gomez872@Example.Com,651-148-294,Madrid,Iniciación Sierra de Gredos,Dacia Duster 4x4,23/10/2025,02/10/2025,65.00,NO
+R-0166,Hugo Castro Santos,Hugo.Castro872@Example.Com,727-495-118,Ávila,Curso de conducción técnica,Isuzu D-Max,23/10/2025,11/10/2025,150.00,NO
+R-0167,Julia Blanco Perez ,JULIA.BLANCO197@EXAMPLE.COM,+34 696 533 984,Toledo,Curso de conducción técnica,Mitsubishi Montero,23/10/2025,19/10/2025,150.00,SI
+R-0168,Javier Gil Garrido ,javier.gil696@example.com,+34 783 354 148,Valladolid,Alto Tajo,Nissan Patrol,24/10/2025,18/10/2025,90.00,NO
+R-0169,Laura Castillo Muñoz,laura.castillo922@example.com,(+34) 624382315,Zaragoza,Pirineo Aragonés (2 días),Nissan Patrol,24/10/2025,06/10/2025,190.00,SI
+R-0170,Elena Garrido Vázquez,elena.garrido203@example.org,777 29 24 16,Zaragoza,Curso de conducción técnica,Mitsubishi Montero,25/10/2025,13/10/2025,150.00,SI
+R-0171,Sandra Sanz Martín ,SANDRA.SANZ904@EXAMPLE.ORG,753 20 53 91,Madrid,Alto Tajo,Toyota Land Cruiser,30/10/2025,03/10/2025,90.00,SI
+R-0172,Lucía Castro Medina,lucia.castro921@example.net,745 49 28 45,Madrid,Serranía de Cuenca,Suzuki Jimny,31/10/2025,24/10/2025,85.00,SI
+R-0173,Raquel Romero Sánchez,raquel.romero828@example.org,704083781,Albacete,Pirineo Aragonés (2 días),Mitsubishi Montero,01/11/2025,29/10/2025,190.00,NO
+R-0174,Raquel  Castillo Garcia,Raquel.Castillo820@Example.Org,788411879,Madrid,Alto Tajo,Suzuki Jimny,01/11/2025,17/10/2025,90.00,NO
+R-0175,Elena Navarro Gómez,elena.navarro470@example.com,753-645-568,Madrid,Monegros extremo,Mitsubishi Montero,05/11/2025,28/10/2025,120.00,
+R-0176,Patricia Muñoz Navarro,patricia.munoz344@example.com,0034706450114,Toledo,Ruta nocturna Guadarrama,Isuzu D-Max,06/11/2025,31/10/2025,55.00,NO
+R-0177,Diego Ruiz Serrano, diego.ruiz744@example.org ,+34 790 898 233,Cuenca,Ruta nocturna Guadarrama,Jeep Wrangler,06/11/2025,08/10/2025,55.00,SI
+R-0178,Alberto Torres Ruiz,alberto.torres656@example.com,(+34) 642628370,Albacete,Monegros extremo,Mitsubishi Montero,11/11/2025,07/11/2025,120.00,SI
+R-0179,Patricia Martínez Gil,patricia.martinez358@example.com,796-570-960,Guadalajara,Serranía de Cuenca,Ford Ranger,11/11/2025,03/11/2025,85.00,SI
+R-0180,ÓSCAR MUÑOZ GARRIDO ,oscar.munoz339@example.org,680-620-332,Valladolid,Monegros extremo,Dacia Duster 4x4,11/11/2025,24/10/2025,120.00,SI
+R-0181,Irene Díaz Ramírez,irene.diaz615@example.org,34737827608,Madrid,Alto Tajo,Nissan Patrol,12/11/2025,29/10/2025,90.00,NO
+R-0182,Marcos Cortés Garrido,marcos.cortes193@example.net,0034683271745,Madrid,Serranía de Cuenca,Jeep Wrangler,13/11/2025,25/10/2025,85.00,SI
+R-0183,Daniel Ruiz Vazquez,DANIEL.RUIZ18@EXAMPLE.ORG,0034711352882,Toledo,Pirineo Aragonés (2 días),Nissan Patrol,18/11/2025,02/11/2025,190.00,NO
+R-0184,Víctor Alonso Garrido ,,629006026,Guadalajara,Curso de conducción técnica,Suzuki Jimny,18/11/2025,09/11/2025,150.00,NO
+R-0185,Víctor Serrano Molina,VICTOR.SERRANO217@EXAMPLE.ORG,+34 700 297 875,Madrid,Ruta nocturna Guadarrama,Jeep Wrangler,22/11/2025,28/10/2025,55.00,NO
+R-0186,Irene Cortés García,irene.cortes720@example.org,0034692275535,Guadalajara,Monegros extremo,Dacia Duster 4x4,22/11/2025,02/11/2025,120.00,NO
+R-0187,Inés Blanco Sánchez ,ines.blanco951@example.com,601-954-446,Madrid,Monegros extremo,Mitsubishi Montero,23/11/2025,30/10/2025,120.00,SI
+R-0188,Javier Gil Garrido,javier.gil696@example.com,783 35 41 48,Valladolid,Pirineo Aragonés (2 días),Nissan Patrol,24/11/2025,22/11/2025,190.00,NO
+R-0189,ANDRÉS IGLESIAS,andres.iglesias521@example.org,34713497367,Madrid,Iniciación Sierra de Gredos,Mitsubishi Montero,25/11/2025,28/10/2025,65.00,SI
+R-0190,Raquel Sanz Ortega, raquel.sanz958@example.net  ,34668771099,Toledo,Iniciación Sierra de Gredos,Jeep Wrangler,29/11/2025,27/11/2025,65.00,SI
+R-0191,Iván Santos Vázquez,ivan.santos826@example.org,741-586-627,Madrid,Serranía de Cuenca,Suzuki Jimny,29/11/2025,24/11/2025,85.00,SI
+R-0192,Lucía Navarro Ramos,Lucia.Navarro227@Example.Net,+34 720 830 412,Ávila,Alto Tajo,Mercedes Clase G,30/11/2025,20/11/2025,90.00,SI
+R-0193,Pablo  Lopez Cortes,PABLO.LOPEZ625@EXAMPLE.NET,747-894-018,Guadalajara,Serranía de Cuenca,Toyota Land Cruiser,02/12/2025,20/11/2025,85.00,NO
+R-0194,Teresa  Fernández Molina,,692 26 38 79,Segovia,Serranía de Cuenca,Suzuki Jimny,05/12/2025,21/11/2025,85.00,SI
+R-0195,PABLO SANTOS MOLINA,PABLO.SANTOS491@EXAMPLE.COM,0034731778486,Guadalajara,Alto Tajo,Dacia Duster 4x4,07/12/2025,03/12/2025,90.00,NO
+R-0196,Carmen Cortés Santos,carmen.cortes183@example.com,(+34) 633702718,Segovia,Alto Tajo,Nissan Patrol,07/12/2025,09/11/2025,90.00,NO
+R-0197,Laura  Alonso Blanco,laura.alonso382@example.org,712-652-491,Madrid,Iniciación Sierra de Gredos,Dacia Duster 4x4,08/12/2025,28/11/2025,65.00,SI
+R-0198,Patricia Castro Jimenez,patricia.castro666@example.org,(+34) 618990332,Madrid,Curso de conducción técnica,Suzuki Jimny,11/12/2025,19/11/2025,150.00,NO
+R-0199,CARMEN VÁZQUEZ RUBIO,carmen.vazquez343@example.net,670730809,Madrid,Serranía de Cuenca,Dacia Duster 4x4,13/12/2025,23/11/2025,85.00,SI
+R-0200,Pablo Blanco Serrano,Pablo.Blanco884@Example.Com,646 35 11 02,Madrid,Monegros extremo,Land Rover Defender,14/12/2025,04/12/2025,120.00,SI
+R-0201,Alicia Ortega,alicia.ortega978@example.org,(+34) 710475168,Cuenca,Monegros extremo,Ford Ranger,15/12/2025,04/12/2025,120.00,NO
+R-0202,RUBÉN ORTEGA MEDINA,ruben.ortega366@example.com,623841649,Ávila,Iniciación Sierra de Gredos,Mitsubishi Montero,17/12/2025,11/12/2025,65.00,SI
+R-0203,Pablo Marín Molina ,pablo.marin984@example.com,612984850,Madrid,Iniciación Sierra de Gredos,Jeep Wrangler,17/12/2025,26/11/2025,65.00,SI
+R-0204,Marcos  Ramírez Molina,marcos.ramirez127@example.com,0034655932825,Madrid,Monegros extremo,Mercedes Clase G,19/12/2025,14/12/2025,120.00,NO
+R-0205,Javier Medina Romero,Javier.Medina926@Example.Net,779996195,Madrid,Alto Tajo,Toyota Land Cruiser,19/12/2025,06/12/2025,90.00,NO
+R-0206,Nuria Romero Ramos,nuria.romero709@example.org,711 17 44 32,Guadalajara,Curso de conducción técnica,Ford Ranger,23/12/2025,24/11/2025,150.00,SI
+R-0207,Sandra Gil Rubio ,SANDRA.GIL159@EXAMPLE.NET,34615725524,Madrid,Ruta nocturna Guadarrama,Dacia Duster 4x4,23/12/2025,29/11/2025,55.00,NO
+R-0208,Natalia Ortega,,34652401376,Madrid,Ruta nocturna Guadarrama,Mitsubishi Montero,24/12/2025,06/12/2025,55.00,SI
+R-0209,Raquel Cortés Santos,marta.cortes221@example.org,694 94 82 14,Madrid,Monegros extremo,Ford Ranger,26/12/2025,05/12/2025,120.00,
+R-0053,Diego Gómez Ramos,diego.gomez872@example.com,651-148-294,Madrid,Serranía de Cuenca,Dacia Duster 4x4,25/10/2024,25/09/2024,85.00,NO
+R-0210,Carmen García Gutiérrez,carmen.garcia582@example.net  ,+34 725 996 775,Madrid,Serranía de Cuenca,Toyota Land Cruiser,28/12/2025,18/12/2025,85.00,NO
+R-0211,Julia Castro Hernández,julia.castro376@example.net,0034744193039,Albacete,Ruta nocturna Guadarrama,Mitsubishi Montero,29/12/2025,06/12/2025,55.00,NO
+R-0212,Marcos Torres Díaz,MARCOS.TORRES362@EXAMPLE.COM,0034777647258,Ávila,Serranía de Cuenca,Mercedes Clase G,01/01/2026,26/12/2025,85.00,SI
+R-0213,Raquel  Gutiérrez Muñoz,Raquel.Gutierrez481@Example.Net,(+34) 610875262,Madrid,Serranía de Cuenca,Isuzu D-Max,01/01/2026,03/12/2025,85.00,SI
+R-0214,744193039,julia.castro376@example.net,0034744193039,Albacete,Curso de conducción técnica,Mitsubishi Montero,03/01/2026,22/12/2025,150.00,NO
+R-0215,Gonzalo Ramos Ramos,gonzalo.ramos46@example.org,0034697440252,Madrid,Alto Tajo,Isuzu D-Max,03/01/2026,25/12/2025,90.00,SI
+R-0216,Óscar Castro Gómez,maria.castro505@example.net,34791452441,Madrid,Monegros extremo,Ford Ranger,05/01/2026,06/12/2025,120.00,NO
+R-0217,Sergio Garrido Gómez,Sergio.Garrido867@Example.Net,+34 752 003 468,Guadalajara,Serranía de Cuenca,Suzuki Jimny,05/01/2026,31/12/2025,85.00,SI
+R-0218,Alberto  Cortés Castillo,alberto.cortes623@example.com,+34 770 675 548,Guadalajara,Monegros extremo,Toyota Land Cruiser,06/01/2026,08/12/2025,120.00,SI
+R-0219,Carlos Castro Sánchez,carlos.castro329@example.org,0034755722348,Valladolid,Curso de conducción técnica,Dacia Duster 4x4,06/01/2026,13/12/2025,150.00,NO
+R-0220,Alicia Serrano Gómez,alicia.serrano222@example.org,(+34) 646175442,Madrid,Curso de conducción técnica,Nissan Patrol,07/01/2026,30/12/2025,150.00,
+R-0221,SILVIA GÓMEZ MARTÍNEZ, silvia.gomez694@example.net ,745633864,Zaragoza,Ruta nocturna Guadarrama,Toyota Land Cruiser,08/01/2026,09/12/2025,55.00,NO
+R-0222,PAULA IGLESIAS TORRES ,PAULA.IGLESIAS913@EXAMPLE.COM,+34 662 819 198,Ávila,Ruta nocturna Guadarrama,Isuzu D-Max,15/01/2026,08/01/2026,55.00,NO
+R-0223,Diego Ruiz Serrano,DIEGO.RUIZ744@EXAMPLE.ORG,790898233,Cuenca,Pirineo Aragonés (2 días),Jeep Wrangler,18/01/2026,03/01/2026,190.00,SI
+R-0224,Víctor Gil Alonso ,victor.gil866@example.org,654 86 43 90,Segovia,Monegros extremo,Nissan Patrol,20/01/2026,17/01/2026,120.00,NO
+R-0225,Marcos  Cortés Garrido,marcos.cortes193@example.net,683271745,Madrid,Ruta nocturna Guadarrama,Jeep Wrangler,20/01/2026,08/01/2026,55.00,SI
+R-0226,Diego Jiménez Torres,DIEGO.JIMENEZ376@EXAMPLE.NET  ,604718480,Ávila,Monegros extremo,Dacia Duster 4x4,20/01/2026,23/12/2025,120.00,
+R-0227,Raquel Cortés Santos,marta.cortes221@example.org,694 94 82 14,Madrid,Pirineo Aragonés (2 días),Ford Ranger,21/01/2026,22/12/2025,190.00,SI
+R-0228,Jorge Rubio Lopez, jorge.rubio627@example.com ,617-570-601,Toledo,Ruta nocturna Guadarrama,Isuzu D-Max,23/01/2026,07/01/2026,55.00,SI
+R-0229,Carlos Alonso Castillo,carlos.alonso694@example.net,+34 791 622 624,Zaragoza,Ruta nocturna Guadarrama,Suzuki Jimny,24/01/2026,22/01/2026,55.00,SI
+R-0230,Jorge Molina Sanchez,jorge.molina811@example.com,746 50 76 69,Ávila,Curso de conducción técnica,Mercedes Clase G,26/01/2026,15/01/2026,150.00,SI
+R-0231,Inés López Núñez,ines.lopez989@example.org,0034720599728,Madrid,Pirineo Aragonés (2 días),Mercedes Clase G,28/01/2026,29/12/2025,190.00,NO
+R-0232,Carmen Navarro Rubio,CARMEN.NAVARRO535@EXAMPLE.ORG,+34 730 050 297,Segovia,Serranía de Cuenca,Mitsubishi Montero,28/01/2026,01/01/2026,85.00,SI
+R-0233,Patricia Castro Jiménez,PATRICIA.CASTRO666@EXAMPLE.ORG,618 99 03 32,Madrid,Curso de conducción técnica,Suzuki Jimny,29/01/2026,12/01/2026,150.00,NO
+R-0234,TERESA MEDINA MARTÍN,Teresa.Medina16@Example.Com,760180613,Albacete,Pirineo Aragonés (2 días),Dacia Duster 4x4,29/01/2026,27/01/2026,190.00,SI
+R-0235,IRENE LÓPEZ FERNÁNDEZ,irene.lopez381@example.com,605951747,Ávila,Ruta nocturna Guadarrama,Land Rover Defender,30/01/2026,01/01/2026,55.00,NO
+R-0236,Álvaro Moreno Núñez,ALVARO.MORENO21@EXAMPLE.COM ,34730514786,Guadalajara,Curso de conducción técnica,Dacia Duster 4x4,01/02/2026,18/01/2026,150.00,NO
+R-0237,Pablo Díaz Gómez,pablo.diaz204@example.net,0034760700223,Valladolid,Serranía de Cuenca,Ford Ranger,01/02/2026,27/01/2026,85.00,NO
+R-0238,Paula Iglesias Ruiz,paula.iglesias62@example.net,724 43 17 74,Segovia,Ruta nocturna Guadarrama,Ford Ranger,02/02/2026,26/01/2026,55.00,SI
+R-0239,Adrián Ortega Martínez,ADRIAN.ORTEGA104@EXAMPLE.NET ,(+34) 793199607,Albacete,Iniciación Sierra de Gredos,Jeep Wrangler,05/02/2026,14/01/2026,65.00,SI
+R-0240,GONZALO  BLANCO GUTIÉRREZ,gonzalo.blanco372@example.net,638-525-849,Guadalajara,Curso de conducción técnica,Jeep Wrangler,06/02/2026,17/01/2026,150.00,NO
+R-0241,Marta Cortés,marta.cortes221@example.org,+34 779 318 603,Madrid,Iniciación Sierra de Gredos,Toyota Land Cruiser,10/02/2026,23/01/2026,65.00,NO
+R-0242,Patricia Martínez Gil,patricia.martinez358@example.com,796 57 09 60,Guadalajara,Curso de conducción técnica,Ford Ranger,12/02/2026,04/02/2026,150.00,SI
+R-0243,Alberto  Torres Ruiz,alberto.torres656@example.com,642 62 83 70,Albacete,Curso de conducción técnica,Mitsubishi Montero,17/02/2026,04/02/2026,150.00,SI
+R-0244,Patricia Martín Iglesias,patricia.martin576@example.com,743 37 60 01,Madrid,Alto Tajo,Nissan Patrol,20/02/2026,09/02/2026,90.00,SI
+R-0245,Rafael Perez,rafael.perez129@example.com,0034717958163,Guadalajara,Iniciación Sierra de Gredos,Jeep Wrangler,21/02/2026,29/01/2026,65.00,NO
+R-0246,Lucía Marín Cortés,lucia.marin80@example.com,654688034,Madrid,Pirineo Aragonés (2 días),Ford Ranger,21/02/2026,06/02/2026,190.00,SI
+R-0247,Sergio Núñez García, SERGIO.NUNEZ325@EXAMPLE.NET ,0034718613406,Albacete,Ruta nocturna Guadarrama,Mitsubishi Montero,23/02/2026,14/02/2026,55.00,SI
+R-0248,617057202,silvia.castillo379@example.net,34617057202,Madrid,Alto Tajo,Dacia Duster 4x4,23/02/2026,25/01/2026,90.00,SI
+R-0249,SERGIO  MORENO RUIZ,sergio.moreno478@example.com,(+34) 799381711,Cuenca,Serranía de Cuenca,Mercedes Clase G,24/02/2026,16/02/2026,85.00,SI
+R-0250,Ines Marin Nunez,ines.marin990@example.com,34738581762,Guadalajara,Curso de conducción técnica,Suzuki Jimny,25/02/2026,16/02/2026,150.00,NO
+R-0251,Marta  Pérez Ruiz,marta.perez327@example.org  ,0034729795573,Madrid,Serranía de Cuenca,Nissan Patrol,25/02/2026,10/02/2026,85.00,SI
+R-0252,Álvaro Domínguez Castro ,alvaro.dominguez493@example.com,34766248633,Madrid,Serranía de Cuenca,Suzuki Jimny,01/03/2026,26/02/2026,85.00,SI
+R-0253,Lucía Alonso Álvarez,lucia.alonso779@example.org,697-604-343,Valladolid,Iniciación Sierra de Gredos,Nissan Patrol,02/03/2026,18/02/2026,65.00,NO
+R-0254,Iván Marín Gutiérrez ,ivan.marin325@example.net,0034719955939,Madrid,Pirineo Aragonés (2 días),Isuzu D-Max,04/03/2026,02/02/2026,190.00,NO
+R-0255,Carlos Iglesias Ortega,carlos.iglesias813@example.com,+34 738 546 905,Albacete,Curso de conducción técnica,Dacia Duster 4x4,09/03/2026,17/02/2026,150.00,SI
+R-0256,ELENA NÚÑEZ IGLESIAS ,elena.nunez612@example.net,0034704151780,Madrid,Alto Tajo,Land Rover Defender,09/03/2026,21/02/2026,90.00,SI
+R-0257,Javier Jiménez Martín ,javier.jimenez745@example.org  ,730-949-857,Toledo,Serranía de Cuenca,Mercedes Clase G,09/03/2026,26/02/2026,85.00,SI
+R-0258,Alicia Ruiz,alicia.ruiz592@example.net,750-610-485,Madrid,Serranía de Cuenca,Jeep Wrangler,09/03/2026,07/02/2026,85.00,SI
+R-0259,Beatriz Hernández Ruiz,Beatriz.Hernandez684@Example.Org,663973275,Madrid,Curso de conducción técnica,Jeep Wrangler,09/03/2026,26/02/2026,150.00,SI
+R-0260,Gonzalo Iglesias Díaz ,gonzalo.iglesias550@example.org,(+34) 708948746,Guadalajara,Serranía de Cuenca,Land Rover Defender,10/03/2026,08/02/2026,85.00,
+R-0261,María Castro ,MARIA.CASTRO505@EXAMPLE.NET,628382226,Guadalajara,Ruta nocturna Guadarrama,Ford Ranger,13/03/2026,15/02/2026,55.00,SI
+R-0262,Adrián Ramírez Torres,adrian.ramirez946@example.net,703-301-320,Toledo,Iniciación Sierra de Gredos,Isuzu D-Max,14/03/2026,10/03/2026,65.00,SI
+R-0263,Lucía Fernández Díaz,Lucia.Fernandez785@Example.Net,620701692,Albacete,Alto Tajo,Dacia Duster 4x4,14/03/2026,12/02/2026,90.00,SI
+R-0264,Nuria Gutiérrez Gil,Nuria.Gutierrez96@Example.Org,(+34) 603817805,Segovia,Alto Tajo,Dacia Duster 4x4,15/03/2026,23/02/2026,90.00,
+R-0265,770812977,Julia.Romero93@Example.Com,0034770812977,Madrid,Ruta nocturna Guadarrama,Mitsubishi Montero,17/03/2026,08/03/2026,55.00,NO
+R-0266,María Molina Moreno,maria.molina908@example.net ,717 11 24 33,Toledo,Monegros extremo,Nissan Patrol,20/03/2026,05/03/2026,120.00,SI
+R-0267,Jorge Gomez Ortega,JORGE.GOMEZ772@EXAMPLE.COM,753 54 61 14,Ávila,Ruta nocturna Guadarrama,Nissan Patrol,22/03/2026,11/03/2026,55.00,SI
+R-0268,Julia Moreno Hernández,julia91.trabajo@example.org,(+34) 784526309,Ávila,Curso de conducción técnica,Ford Ranger,23/03/2026,17/03/2026,150.00,SI
+R-0269,Raquel Romero,raquel.romero828@example.org,(+34) 704083781,Albacete,Pirineo Aragonés (2 días),Mitsubishi Montero,24/03/2026,20/03/2026,190.00,NO
+R-0270,Lucía Alonso Álvarez,LUCIA.ALONSO779@EXAMPLE.ORG,697-604-343,Valladolid,Curso de conducción técnica,Nissan Patrol,24/03/2026,07/03/2026,150.00,NO
+R-0271,RUBÉN ORTEGA MEDINA,ruben.ortega366@example.com,34623841649,Ávila,Pirineo Aragonés (2 días),Mitsubishi Montero,25/03/2026,13/03/2026,190.00,SI
+R-0272,Alberto Castro Molina,ALBERTO.CASTRO285@EXAMPLE.COM,697-447-660,Guadalajara,Ruta nocturna Guadarrama,Mercedes Clase G,25/03/2026,05/03/2026,55.00,SI
+R-0273,Marta  Pérez Ruiz,marta.perez327@example.org ,729795573,Madrid,Monegros extremo,Nissan Patrol,25/03/2026,10/03/2026,120.00,SI
+R-0274,JULIA PÉREZ DÍAZ,julia48.trabajo@example.org,+34 758 500 370,Madrid,Monegros extremo,Dacia Duster 4x4,26/03/2026,08/03/2026,120.00,
+R-0275,Marcos Cortés Garrido,marcos.cortes193@example.net,683 27 17 45,Madrid,Monegros extremo,Jeep Wrangler,28/03/2026,26/03/2026,120.00,SI
+R-0276,Natalia Martínez Muñoz,SERGIO.MARTINEZ671@EXAMPLE.ORG,675-682-052,Toledo,Monegros extremo,Dacia Duster 4x4,31/03/2026,29/03/2026,120.00,NO
+R-0277,Rafael Hernández Castillo,RAFAEL.HERNANDEZ416@EXAMPLE.NET,(+34) 617967720,Guadalajara,Ruta nocturna Guadarrama,Nissan Patrol,31/03/2026,23/03/2026,55.00,NO
+R-0278,Daniel  Torres Alonso,daniel.torres769@example.com,0034702894028,Toledo,Pirineo Aragonés (2 días),Land Rover Defender,01/04/2026,31/03/2026,190.00,NO
+R-0279,Marcos Torres Díaz,marcos.torres362@example.com,777 64 72 58,Ávila,Serranía de Cuenca,Mercedes Clase G,02/04/2026,11/03/2026,85.00,SI
+R-0280,Álvaro Martín Pérez,ALVARO.MARTIN372@EXAMPLE.NET,34612363608,Madrid,Monegros extremo,Jeep Wrangler,02/04/2026,06/03/2026,120.00,SI
+R-0281,Adrián Torres García,marcos.torres362@example.com,(+34) 604118955,Segovia,Pirineo Aragonés (2 días),Isuzu D-Max,03/04/2026,27/03/2026,190.00,NO
+R-0282,Sergio Garrido Gómez,sergio.garrido867@example.net ,+34 752 003 468,Guadalajara,Iniciación Sierra de Gredos,Suzuki Jimny,03/04/2026,26/03/2026,65.00,SI
+R-0283,SERGIO VÁZQUEZ RAMOS,sergio.vazquez956@example.net,+34 626 148 840,Guadalajara,Monegros extremo,Mitsubishi Montero,03/04/2026,05/03/2026,120.00,NO
+R-0284,TERESA  RAMOS ÁLVAREZ,teresa.ramos672@example.org,12-34,Madrid,Curso de conducción técnica,Mitsubishi Montero,04/04/2026,10/03/2026,150.00,SI
+R-0285,Laura Martin Sanz,laura.martin848@example.com,617-820-540,Guadalajara,Serranía de Cuenca,Isuzu D-Max,05/04/2026,13/03/2026,85.00,
+R-0286,Lucía Marín Cortés,LUCIA.MARIN80@EXAMPLE.COM,654688034,Madrid,Pirineo Aragonés (2 días),Ford Ranger,06/04/2026,23/03/2026,190.00,
+R-0287,Beatriz Núñez,beatriz.nunez39@example.org,+34 679 137 298,Ávila,Curso de conducción técnica,Nissan Patrol,08/04/2026,28/03/2026,150.00,SI
+R-0288,Julia Torres Garrido,julia.torres55@example.org,+34 788 281 126,Guadalajara,Curso de conducción técnica,Dacia Duster 4x4,09/04/2026,01/04/2026,150.00,
+R-0289,Inés  García Blanco,ines.garcia283@example.com,735628353,Madrid,Pirineo Aragonés (2 días),Mitsubishi Montero,09/04/2026,13/03/2026,190.00,SI
+R-0290,SILVIA  RAMÍREZ CORTÉS ,SILVIA.RAMIREZ825@EXAMPLE.ORG,+34 625 682 107,Madrid,Monegros extremo,Toyota Land Cruiser,12/04/2026,20/03/2026,120.00,SI
+R-0291,Natalia  Vázquez Martín,natalia68.trabajo@example.net,+34 742 843 528,Madrid,Pirineo Aragonés (2 días),Jeep Wrangler,14/04/2026,10/04/2026,190.00,SI
+R-0292,Pablo Blanco Serrano,Pablo.Blanco884@Example.Com,34646351102,Madrid,Curso de conducción técnica,Land Rover Defender,14/04/2026,01/04/2026,150.00,SI
+R-0293,Carlos Garrido Molina,carlos.garrido991@example.org,+34 750 074 851,Guadalajara,Monegros extremo,Dacia Duster 4x4,14/04/2026,03/04/2026,120.00,SI
+R-0294,Sergio Garrido Gómez,sergio.garrido867@example.net  ,+34 752 003 468,Guadalajara,Monegros extremo,Suzuki Jimny,17/04/2026,04/04/2026,120.00,SI
+R-0295,Sergio Martinez Ramos,sergio.martinez671@example.org,34608754751,Ávila,Pirineo Aragonés (2 días),Mercedes Clase G,18/04/2026,11/04/2026,190.00,NO
+R-0296,María Torres García,maria.torres654@example.com,0034604263716,Ávila,Ruta nocturna Guadarrama,Nissan Patrol,20/04/2026,16/04/2026,55.00,SI
+R-0297,Sergio Núñez García,sergio.nunez325@example.net,0034718613406,Albacete,Pirineo Aragonés (2 días),Mitsubishi Montero,20/04/2026,27/03/2026,190.00,SI
+R-0298,Javier Medina García,javier.medina81@example.com,605 20 07 00,Zaragoza,Alto Tajo,Nissan Patrol,21/04/2026,17/04/2026,90.00,SI
+R-0299,Gonzalo Torres López,gonzalo.torres908@example.com,+34 720 568 326,Toledo,Alto Tajo,Toyota Land Cruiser,22/04/2026,23/03/2026,90.00,SI
+R-0300,PABLO LÓPEZ CORTÉS,pablo.lopez625@example.net,747-894-018,Guadalajara,Curso de conducción técnica,Toyota Land Cruiser,22/04/2026,28/03/2026,150.00,NO
+R-0301,Cristina Medina Cortés,cristina.medina396@example.org,613327967,Madrid,Pirineo Aragonés (2 días),Ford Ranger,24/04/2026,25/03/2026,190.00,SI
+R-0302,Álvaro Domínguez Castro,ALVARO.DOMINGUEZ493@EXAMPLE.COM,766-248-633,Madrid,Pirineo Aragonés (2 días),Suzuki Jimny,24/04/2026,10/04/2026,190.00,SI
+R-0303,Cristina Hernández Blanco,cristina.hernandez464@example.org,731211119,Albacete,Monegros extremo,Suzuki Jimny,24/04/2026,02/04/2026,120.00,NO
+R-0304,Raquel Marín,raquel.marin485@example.org,+34 704 054 246,Cuenca,Monegros extremo,Mitsubishi Montero,26/04/2026,16/04/2026,120.00,SI
+R-0305,Laura Fernández Molina,laura.fernandez486@example.net,+34 690 727 615,Madrid,Curso de conducción técnica,Jeep Wrangler,29/04/2026,16/04/2026,150.00,SI
+R-0306,Sergio Jiménez Garrido,Sergio.Jimenez893@Example.Net,672 52 78 12,Madrid,Serranía de Cuenca,Ford Ranger,30/04/2026,01/04/2026,85.00,SI
+R-0307,Alicia Santos Pérez,alicia.santos954@example.org,34607477763,Valladolid,Monegros extremo,Dacia Duster 4x4,30/04/2026,12/04/2026,120.00,NO
+R-0308,JULIA  TORRES GARRIDO,julia33.trabajo@example.net,34788281126,Guadalajara,Iniciación Sierra de Gredos,Dacia Duster 4x4,02/05/2026,04/04/2026,65.00,SI
+R-0309,Carmen Alonso Iglesias,carmen.alonso543@example.org,(+34) 693073368,Cuenca,Serranía de Cuenca,Suzuki Jimny,02/05/2026,15/04/2026,85.00,SI
+R-0310,Óscar Castro Gómez,Maria.Castro505@Example.Net,791452441,Madrid,Ruta nocturna Guadarrama,Ford Ranger,03/05/2026,29/04/2026,55.00,SI
+R-0311,Natalia Ramírez Serrano,natalia.ramirez313@example.com,620 28 48 52,Guadalajara,Iniciación Sierra de Gredos,Dacia Duster 4x4,05/05/2026,17/04/2026,65.00,SI
+R-0312,Nuria Romero Ramos,nuria61.trabajo@example.org,(+34) 711174432,Guadalajara,Curso de conducción técnica,Ford Ranger,07/05/2026,18/04/2026,150.00,SI
+R-0313,Natalia Moreno Cortés,natalia.moreno712@example.org,0034761807567,Valladolid,Pirineo Aragonés (2 días),Nissan Patrol,08/05/2026,20/04/2026,190.00,NO
+R-0314,Diego Romero Gómez,diego.romero440@example.org,783123294,Segovia,Iniciación Sierra de Gredos,Dacia Duster 4x4,08/05/2026,05/05/2026,65.00,SI
+R-0315,RAQUEL MARÍN,raquel.marin485@example.org,704 05 42 46,Cuenca,Pirineo Aragonés (2 días),Mitsubishi Montero,09/05/2026,09/04/2026,190.00,SI
+R-0316,Hugo Castro Santos,hugo.castro872@example.com,727 49 51 18,Ávila,Alto Tajo,Isuzu D-Max,09/05/2026,26/04/2026,90.00,NO
+R-0317,Raquel Marín Núñez,raquel.marin485@example.org,0034704054246,Cuenca,Pirineo Aragonés (2 días),Mitsubishi Montero,10/05/2026,25/04/2026,190.00,SI
+R-0318,Diego Medina Iglesias,diego.medina607@example.net,(+34) 670853867,Madrid,Monegros extremo,Land Rover Defender,11/05/2026,28/04/2026,120.00,SI
+R-0319,Inés  Gil Blanco, Ines.Gil903@Example.Net ,+34 713 493 272,Zaragoza,Iniciación Sierra de Gredos,Toyota Land Cruiser,12/05/2026,13/04/2026,65.00,NO
+R-0320,Natalia Vázquez Martín,natalia.vazquez337@example.org,742-843-528,Madrid,Monegros extremo,Jeep Wrangler,14/05/2026,05/05/2026,120.00,SI
+R-0321,Laura Martín Sanz,laura.martin848@example.com,617-820-540,Guadalajara,Serranía de Cuenca,Isuzu D-Max,15/05/2026,21/04/2026,85.00,NO
+R-0322,Alberto López Cortés,alberto.lopez434@example.net,686404635,Madrid,Iniciación Sierra de Gredos,Ford Ranger,15/05/2026,17/04/2026,65.00,NO
+R-0323,MARTA  PÉREZ RUIZ,MARTA.PEREZ327@EXAMPLE.ORG,729 79 55 73,Madrid,Iniciación Sierra de Gredos,Nissan Patrol,19/05/2026,29/04/2026,65.00,SI
+R-0324,Adrián Molina Gómez ,adrian.molina721@example.com,716199456,Albacete,Ruta nocturna Guadarrama,Isuzu D-Max,21/05/2026,13/05/2026,55.00,SI
+R-0325,Sergio Ramírez Gutiérrez,sergio.ramirez459@example.org,0034747967452,Madrid,Pirineo Aragonés (2 días),Isuzu D-Max,22/05/2026,18/05/2026,190.00,
+R-0326,Cristina Hernández Blanco,CRISTINA.HERNANDEZ464@EXAMPLE.ORG,0034731211119,Albacete,Ruta nocturna Guadarrama,Suzuki Jimny,23/05/2026,29/04/2026,55.00,NO
+R-0327,Rafael Núñez Ramírez,rafael.nunez720@example.org,773284093,Guadalajara,Monegros extremo,Suzuki Jimny,26/05/2026,05/05/2026,120.00,NO
+R-0328,Julia Castro Hernández,julia.castro376@example.net,744 19 30 39,Albacete,Alto Tajo,Mitsubishi Montero,27/05/2026,15/05/2026,90.00,NO
+R-0329,Sandra Núñez Gil,Sandra.Nunez787@Example.Com,+34 688 905 481,Madrid,Iniciación Sierra de Gredos,Land Rover Defender,27/05/2026,19/05/2026,65.00,SI
+R-0330,Alicia Vázquez López,alicia.vazquez330@example.net,abc,Zaragoza,Pirineo Aragonés (2 días),Nissan Patrol,29/05/2026,10/05/2026,190.00,SI
+R-0331,Marcos Ramos ,marcos.ramos811@example.org,34656709048,Valladolid,Monegros extremo,Toyota Land Cruiser,30/05/2026,19/05/2026,120.00,SI
+R-0332,Julia Blanco Perez,JULIA.BLANCO197@EXAMPLE.COM,+34 696 533 984,Toledo,Pirineo Aragonés (2 días),Mitsubishi Montero,02/06/2026,15/05/2026,190.00,SI
+R-0333,CARMEN NÚÑEZ FERNÁNDEZ,carmen33.trabajo@example.org  ,999,Segovia,Curso de conducción técnica,Jeep Wrangler,03/06/2026,22/05/2026,150.00,NO
+R-0334,ANDRÉS LÓPEZ ROMERO,andres.lopez211@example.org,623 66 68 33,Guadalajara,Serranía de Cuenca,Mercedes Clase G,04/06/2026,17/05/2026,85.00,SI
+R-0335,Natalia Martínez Muñoz,,675682052,Toledo,Iniciación Sierra de Gredos,Dacia Duster 4x4,06/06/2026,17/05/2026,65.00,NO
+R-0336,Rafael Sanz Navarro,,0034756830686,Toledo,Monegros extremo,Isuzu D-Max,07/06/2026,16/05/2026,120.00,NO
+R-0337,CARLOS MARTÍNEZ HERNÁNDEZ,carlos.martinez592@example.org,34644214313,Guadalajara,Ruta nocturna Guadarrama,Mercedes Clase G,10/06/2026,06/06/2026,55.00,NO
+R-0338,Adrián Ramírez Torres,ADRIAN.RAMIREZ946@EXAMPLE.NET,0034703301320,Toledo,Iniciación Sierra de Gredos,Isuzu D-Max,12/06/2026,21/05/2026,65.00,SI
+R-0339,Diego  Fernández Alonso,diego.fernandez435@example.com,34712443952,Madrid,Serranía de Cuenca,Suzuki Jimny,12/06/2026,08/06/2026,85.00,SI
+R-0340,Gonzalo Blanco,gonzalo.blanco372@example.net,34638525849,Guadalajara,Pirineo Aragonés (2 días),Jeep Wrangler,14/06/2026,16/05/2026,190.00,NO
+R-0341,Teresa Domínguez Alonso,Teresa.Dominguez708@Example.Com,34775888144,Madrid,Iniciación Sierra de Gredos,Nissan Patrol,17/06/2026,05/06/2026,65.00,NO
+R-0342,Inés Blanco Sánchez,ines.blanco951@example.com,(+34) 601954446,Madrid,Ruta nocturna Guadarrama,Mitsubishi Montero,18/06/2026,22/05/2026,55.00,SI
+R-0343,Alicia Hernández,ALICIA.HERNANDEZ716@EXAMPLE.ORG,+34 689 439 252,Segovia,Monegros extremo,Land Rover Defender,18/06/2026,27/05/2026,120.00,SI
+R-0344,Miguel  Blanco Cortés,,0034713831294,Ávila,Monegros extremo,Nissan Patrol,20/06/2026,05/06/2026,120.00,SI
+R-0345,Paula Muñoz Gil,paula.munoz172@example.net,+34 767 534 789,Ávila,Pirineo Aragonés (2 días),Nissan Patrol,22/06/2026,02/06/2026,190.00,NO
+R-0346,Patricia Gil Álvarez,patricia13.trabajo@example.com,735-577-879,Guadalajara,Iniciación Sierra de Gredos,Land Rover Defender,24/06/2026,25/05/2026,65.00,SI
+R-0347,704054246,raquel.marin485@example.org ,704054246,Cuenca,Iniciación Sierra de Gredos,Mitsubishi Montero,24/06/2026,04/06/2026,65.00,
+R-0348,Pablo Blanco Iglesias,PABLO.BLANCO344@EXAMPLE.ORG,647-448-059,Guadalajara,Serranía de Cuenca,Isuzu D-Max,24/06/2026,20/06/2026,85.00,SI
+R-0349,Elena Garrido Vázquez,elena.garrido203@example.org,0034777292416,Zaragoza,Pirineo Aragonés (2 días),Mitsubishi Montero,26/06/2026,31/05/2026,190.00,NO
+R-0350,Sergio Vázquez Ruiz,sergio.vazquez481@example.net,0034711387592,Madrid,Serranía de Cuenca,Nissan Patrol,30/06/2026,27/06/2026,85.00,SI
+R-0351,Nuria Moreno Gutiérrez,nuria.moreno852@example.com,694394911,Zaragoza,Serranía de Cuenca,Toyota Land Cruiser,30/06/2026,25/06/2026,85.00,SI
+R-0352,Alberto López Cortés,alberto.lopez434@example.net,686 40 46 35,Madrid,Monegros extremo,Ford Ranger,31/02/2026,07/06/2026,120.00,NO
+R-0353,Gonzalo  Ruiz Marín,gonzalo.ruiz215@example.com,(+34) 657030488,Ávila,Alto Tajo,Mercedes Clase G,08/07/2026,27/06/2026,90.00,NO
+R-0354,Lucía Torres Ruiz,lucia.torres414@example.org,616269583,Toledo,Curso de conducción técnica,Isuzu D-Max,11/07/2026,15/06/2026,150.00,NO
+R-0355,Irene  López Fernández,irene.lopez381@example.com,0034605951747,Ávila,Monegros extremo,Land Rover Defender,11/07/2026,01/07/2026,120.00,NO
+R-0356,Miguel Díaz Ortega,MIGUEL.DIAZ572@EXAMPLE.ORG,738 51 33 55,Madrid,Curso de conducción técnica,Mercedes Clase G,12/07/2026,12/06/2026,150.00,SI
+R-0357,Inés López Núñez,ines.lopez989@example.org,+34 720 599 728,Madrid,Curso de conducción técnica,Mercedes Clase G,21/07/2026,03/07/2026,150.00,
+R-0358,Alicia Vázquez López,ALICIA.VAZQUEZ330@EXAMPLE.NET,677785457,Zaragoza,Curso de conducción técnica,Nissan Patrol,21/07/2026,08/07/2026,150.00,SI
+R-0359,635953494,elena.gutierrez732@example.com,0034635953494,Madrid,Iniciación Sierra de Gredos,Jeep Wrangler,22/07/2026,13/07/2026,65.00,NO
+R-0360,728871415,nuria.munoz863@example.com,728871415,Cuenca,Serranía de Cuenca,Nissan Patrol,24/07/2026,01/07/2026,85.00,SI
+R-0361,Miguel García Domínguez,miguel.garcia515@example.net,(+34) 705183761,Madrid,Curso de conducción técnica,Mitsubishi Montero,27/07/2026,19/07/2026,150.00,SI
+R-0362,Andrés Marín,andres.marin853@example.com ,727-274-504,Cuenca,Ruta nocturna Guadarrama,Mitsubishi Montero,27/07/2026,23/07/2026,55.00,SI
+R-0363,Natalia Rubio Gutierrez,Natalia.Rubio480@Example.Net,682 44 60 26,Madrid,Monegros extremo,Isuzu D-Max,29/07/2026,24/07/2026,120.00,SI
+R-0364,Patricia Serrano Fernandez,patricia.serrano572@example.net,765 17 88 36,Toledo,Curso de conducción técnica,Mitsubishi Montero,04/08/2026,23/07/2026,150.00,SI
+R-0365,Rubén Ortega Medina,ruben.ortega366@example.com,+34 623 841 649,Ávila,Monegros extremo,Mitsubishi Montero,04/08/2026,14/07/2026,120.00,SI
+R-0366,Silvia Rubio Sánchez,silvia.rubio941@example.net,694 80 85 34,Ávila,Alto Tajo,Toyota Land Cruiser,06/08/2026,09/07/2026,90.00,NO
+R-0367,JORGE GARRIDO, jorge.garrido405@example.net  ,797-802-520,Madrid,Ruta nocturna Guadarrama,Ford Ranger,09/08/2026,10/07/2026,55.00,SI
+R-0368,Óscar Sanz Ramírez,Oscar.Sanz443@Example.Com,0034705113249,Zaragoza,Alto Tajo,Land Rover Defender,09/08/2026,05/08/2026,90.00,SI
+R-0369,Jorge Molina Sánchez,Jorge.Molina811@Example.Com,34746507669,Ávila,Curso de conducción técnica,Mercedes Clase G,10/08/2026,08/08/2026,150.00,SI
+R-0370,Carlos Serrano,Carlos.Serrano632@Example.Com,761 58 46 45,Madrid,Serranía de Cuenca,Ford Ranger,11/08/2026,03/08/2026,85.00,NO
+R-0371,Rafael Hernández Iglesias,rafael97.trabajo@example.net,782201805,Madrid,Serranía de Cuenca,Mitsubishi Montero,13/08/2026,29/07/2026,85.00,SI
+R-0372,María Torres García,maria.torres654@example.com,604263716,Ávila,Pirineo Aragonés (2 días),Nissan Patrol,14/08/2026,31/07/2026,190.00,SI
+R-0373,Raquel Sanz Ortega,raquel.sanz958@example.net,668 77 10 99,Toledo,Alto Tajo,Jeep Wrangler,14/08/2026,07/08/2026,90.00,SI
+R-0374,Adrián Torres García, marcos.torres362@example.com  ,604118955,Segovia,Alto Tajo,Isuzu D-Max,15/08/2026,16/07/2026,90.00,NO
+R-0375,Pablo Blanco Sanz,pablo.blanco502@example.com,784 43 17 36,Ávila,Iniciación Sierra de Gredos,Mitsubishi Montero,18/08/2026,17/08/2026,65.00,SI
+R-0376,Adrián  Domínguez Navarro,adrian.dominguez737@example.org,+34 736 347 792,Madrid,Alto Tajo,Ford Ranger,22/08/2026,12/08/2026,90.00,NO
+R-0377,Laura Fernández Molina,LAURA.FERNANDEZ486@EXAMPLE.NET,+34 690 727 615,Madrid,Curso de conducción técnica,Jeep Wrangler,30/08/2026,08/08/2026,150.00,SI
+R-0378,Pablo Marín Hernández,pablo.marin425@example.com,(+34) 722515216,Guadalajara,Curso de conducción técnica,Mercedes Clase G,01/09/2026,04/08/2026,150.00,SI
+R-0379,TERESA  MEDINA MARTÍN,TERESA.MEDINA16@EXAMPLE.COM,34760180613,Albacete,Serranía de Cuenca,Dacia Duster 4x4,04/09/2026,06/08/2026,85.00,SI
+R-0380,Nuria Moreno Blanco,nuria.moreno658@example.org,34632019172,Madrid,Iniciación Sierra de Gredos,Isuzu D-Max,05/09/2026,02/09/2026,65.00,SI
+R-0381,Silvia Ortega Santos,,781-768-878,Guadalajara,Pirineo Aragonés (2 días),Isuzu D-Max,08/09/2026,21/08/2026,190.00,NO
+R-0382,Sergio Martínez Ramos,sergio.martinez671@example.org,608754751,Ávila,Serranía de Cuenca,Mercedes Clase G,12/09/2026,28/08/2026,85.00,NO
+R-0383,Ivan Martin Serrano,,699 12 51 17,Madrid,Ruta nocturna Guadarrama,Land Rover Defender,12/09/2026,06/09/2026,55.00,SI
+R-0384,JAVIER ALONSO MOLINA,JAVIER.ALONSO931@EXAMPLE.COM,(+34) 668445038,Madrid,Monegros extremo,Jeep Wrangler,14/09/2026,16/08/2026,120.00,NO
+R-0385,Silvia Ramírez Cortés ,SILVIA.RAMIREZ825@EXAMPLE.ORG,+34 625 682 107,Madrid,Iniciación Sierra de Gredos,Toyota Land Cruiser,17/09/2026,13/09/2026,65.00,SI
+R-0386,Marta Martin Gomez,marta.martin799@example.com,668-728-540,Madrid,Ruta nocturna Guadarrama,Mitsubishi Montero,18/09/2026,08/09/2026,55.00,SI
+R-0387,Oscar Serrano Perez,Oscar.Serrano231@Example.Org,34750694266,Albacete,Pirineo Aragonés (2 días),Dacia Duster 4x4,23/09/2026,22/09/2026,190.00,NO
+R-0388,Pablo Santos Molina,pablo.santos491@example.com,731-778-486,Guadalajara,Ruta nocturna Guadarrama,Dacia Duster 4x4,24/09/2026,13/09/2026,55.00,NO
+R-0389,Óscar Ruiz Blanco,OSCAR.RUIZ31@EXAMPLE.ORG,(+34) 688589383,Madrid,Iniciación Sierra de Gredos,Isuzu D-Max,27/09/2026,25/09/2026,65.00,NO
+R-0390,Marta Martín Gómez ,marta.martin799@example.com  ,(+34) 668728540,Madrid,Pirineo Aragonés (2 días),Mitsubishi Montero,28/09/2026,13/09/2026,190.00,NO
+R-0391,Paula  Hernández Gil,paula.hernandez368@example.net,765 17 47 26,Madrid,Alto Tajo,Toyota Land Cruiser,02/10/2026,05/09/2026,90.00,NO
+R-0392,Nuria Ramos Castillo,nuria66.trabajo@example.com,34706925666,Madrid,Ruta nocturna Guadarrama,Ford Ranger,04/10/2026,25/09/2026,55.00,NO
+R-0393,Alicia Muñoz Castillo,alicia.munoz699@example.com,+34 719 689 821,Madrid,Curso de conducción técnica,Jeep Wrangler,04/10/2026,20/09/2026,150.00,NO
+R-0394,Elena Garrido Vázquez ,ELENA.GARRIDO203@EXAMPLE.ORG,+34 777 292 416,Zaragoza,Curso de conducción técnica,Mitsubishi Montero,04/10/2026,30/09/2026,150.00,NO
+R-0395,Andrés Martínez López,andres.martinez297@example.org,0034624852722,Madrid,Iniciación Sierra de Gredos,Suzuki Jimny,05/10/2026,25/09/2026,65.00,NO
+R-0396,Alicia Álvarez Jiménez,alicia.alvarez441@example.org,752-743-680,Guadalajara,Curso de conducción técnica,Land Rover Defender,06/10/2026,11/09/2026,150.00,SI
+R-0397,Adrián Rubio Núñez,adrian.rubio278@example.net,34604049180,Toledo,Alto Tajo,Land Rover Defender,06/10/2026,22/09/2026,90.00,SI
+R-0398,Paula Serrano Domínguez,paula54.trabajo@example.net,735-569-632,Segovia,Pirineo Aragonés (2 días),Isuzu D-Max,07/10/2026,04/10/2026,190.00,NO
+R-0399,Raquel Romero Sánchez,raquel.romero828@example.org,0034704083781,Albacete,Monegros extremo,Mitsubishi Montero,10/10/2026,22/09/2026,120.00,NO
+R-0400,Lucía  Marín Cortés, LUCIA.MARIN80@EXAMPLE.COM  ,34654688034,Madrid,Ruta nocturna Guadarrama,Ford Ranger,10/10/2026,03/10/2026,55.00,SI
+R-0401,Daniel López Marín,daniel.lopez265@example.net,673-197-967,Cuenca,Curso de conducción técnica,Toyota Land Cruiser,11/10/2026,14/09/2026,150.00,SI
+R-0402,Paula Muñoz Gil,paula.munoz172@example.net,(+34) 767534789,Ávila,Alto Tajo,Nissan Patrol,13/10/2026,22/09/2026,90.00,SI
+R-0403,Carlos Jiménez Castro,CARLOS.JIMENEZ863@EXAMPLE.NET,34646587306,Guadalajara,Alto Tajo,Suzuki Jimny,14/10/2026,08/10/2026,90.00,SI
+R-0404,Daniel  Torres Alonso,daniel.torres769@example.com,702-894-028,Toledo,Monegros extremo,Land Rover Defender,14/10/2026,02/10/2026,120.00,NO
+R-0405,Javier Rubio Iglesias,Javier.Rubio481@Example.Org,+34 772 128 357,Toledo,Ruta nocturna Guadarrama,Isuzu D-Max,16/10/2026,21/09/2026,55.00,NO
+R-0406,Teresa Fernández Molina,teresa.fernandez82@example.org,692-263-879,Segovia,Pirineo Aragonés (2 días),Suzuki Jimny,16/10/2026,25/09/2026,190.00,SI
+R-0407,Alicia Ruiz Castro ,ALICIA.RUIZ592@EXAMPLE.NET,750610485,Madrid,Iniciación Sierra de Gredos,Jeep Wrangler,16/10/2026,06/10/2026,65.00,SI
+R-0408,Natalia Castillo ,natalia.castillo222@example.com,632-642-118,Guadalajara,Ruta nocturna Guadarrama,Mitsubishi Montero,17/10/2026,18/09/2026,55.00,NO
+R-0409,Elena  Garrido,elena.garrido203@example.org,0034777292416,Zaragoza,Pirineo Aragonés (2 días),Mitsubishi Montero,19/10/2026,11/10/2026,190.00,NO
+R-0410,JULIA BLANCO PÉREZ,JULIA.BLANCO197@EXAMPLE.COM,696 53 39 84,Toledo,Monegros extremo,Mitsubishi Montero,22/10/2026,16/10/2026,120.00,SI
+R-0411,Alicia Hernández Pérez,Alicia.Hernandez716@Example.Org  ,+34 689 439 252,Segovia,Monegros extremo,Land Rover Defender,22/10/2026,18/10/2026,120.00,
+R-0412,Iván Ortega Ruiz,ivan.ortega907@example.net,705576169,Valladolid,Pirineo Aragonés (2 días),Mercedes Clase G,24/10/2026,15/10/2026,190.00,NO
+R-0413,Iván Marín Gutiérrez,ivan.marin325@example.net,(+34) 719955939,Madrid,Curso de conducción técnica,Isuzu D-Max,26/10/2026,23/10/2026,150.00,NO
+R-0414,Marcos Torres Gutiérrez,MARCOS.TORRES959@EXAMPLE.ORG,(+34) 783768917,Segovia,Ruta nocturna Guadarrama,Ford Ranger,29/10/2026,08/10/2026,55.00,NO
+R-0415,Andrés Gil Muñoz,andres.gil610@example.com  ,34676116603,Madrid,Monegros extremo,Toyota Land Cruiser,02/11/2026,30/10/2026,120.00,
+R-0416,Natalia Vázquez Martín,natalia68.trabajo@example.net,(+34) 742843528,Madrid,Ruta nocturna Guadarrama,Jeep Wrangler,04/11/2026,16/10/2026,55.00,SI
+R-0417,Elena Marín,elena.marin479@example.net,757 56 60 55,Guadalajara,Pirineo Aragonés (2 días),Dacia Duster 4x4,07/11/2026,21/10/2026,190.00,SI
+R-0418,Natalia Marín,natalia.marin93@example.com,(+34) 676287204,Toledo,Pirineo Aragonés (2 días),Land Rover Defender,07/11/2026,04/11/2026,190.00,SI
+R-0419,Andrés Fernández Iglesias,andres.fernandez146@example.com,+34 713 521 222,Madrid,Serranía de Cuenca,Dacia Duster 4x4,08/11/2026,04/11/2026,85.00,NO
+R-0420,BEATRIZ MARTÍN PÉREZ,beatriz.martin20@example.net,(+34) 753125978,Ávila,Curso de conducción técnica,Isuzu D-Max,08/11/2026,28/10/2026,150.00,NO
+R-0421,Teresa Sanz Álvarez,teresa.sanz976@example.org,755-597-475,Guadalajara,Serranía de Cuenca,Toyota Land Cruiser,11/11/2026,30/10/2026,85.00,NO
+R-0422,Paula Molina Medina, Paula.Molina689@Example.Com  ,34757178472,Segovia,Serranía de Cuenca,Mercedes Clase G,29/02/2025,01/11/2026,85.00,NO
+R-0423,Natalia Domínguez Fernández,natalia.dominguez808@example.com,(+34) 784951838,Madrid,Curso de conducción técnica,Nissan Patrol,12/11/2026,25/10/2026,150.00,SI
+R-0424,Pablo Blanco Serrano,pablo.blanco884@example.com,+34 646 351 102,Madrid,Alto Tajo,Land Rover Defender,12/11/2026,24/10/2026,90.00,SI
+R-0425,Raquel Romero Sánchez,raquel.romero828@example.org,0034704083781,Albacete,Pirineo Aragonés (2 días),Mitsubishi Montero,12/11/2026,02/11/2026,190.00,NO
+R-0426,María Castro Moreno,maria.castro505@example.net,34628382226,Guadalajara,Ruta nocturna Guadarrama,Ford Ranger,13/11/2026,05/11/2026,55.00,SI
+R-0427,Rubén Ortega Medina,RUBEN.ORTEGA366@EXAMPLE.COM,(+34) 623841649,Ávila,Monegros extremo,Mitsubishi Montero,15/11/2026,25/10/2026,120.00,SI
+R-0428,Sandra Gil Medina,sandra.gil648@example.net,758-845-457,Madrid,Pirineo Aragonés (2 días),Mercedes Clase G,16/11/2026,18/10/2026,190.00,NO
+R-0429,Sandra Sanz Martín,SANDRA.SANZ904@EXAMPLE.ORG,753 20 53 91,Madrid,Serranía de Cuenca,Toyota Land Cruiser,17/11/2026,23/10/2026,85.00,SI
+R-0430,Alberto Castro Ramírez,ALBERTO.CASTRO661@EXAMPLE.ORG,694-098-584,Segovia,Iniciación Sierra de Gredos,Land Rover Defender,20/11/2026,14/11/2026,65.00,NO
+R-0431,Raquel Castillo ,raquel.castillo820@example.org,34788411879,Madrid,Pirineo Aragonés (2 días),Suzuki Jimny,27/11/2026,11/11/2026,190.00,NO
+R-0432,Javier Martínez Gómez,javier.martinez371@example.net,34750283166,Madrid,Iniciación Sierra de Gredos,Suzuki Jimny,28/11/2026,01/11/2026,65.00,SI
+R-0433,Irene Ruiz Diaz,irene.ruiz442@example.net,620 51 97 55,Madrid,Pirineo Aragonés (2 días),Suzuki Jimny,28/11/2026,02/11/2026,190.00,NO
+R-0434,ÓSCAR GIL MEDINA ,OSCAR.GIL768@EXAMPLE.ORG,(+34) 760533174,Madrid,Iniciación Sierra de Gredos,Nissan Patrol,28/11/2026,25/11/2026,65.00,NO
