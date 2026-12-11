@@ -15,13 +15,14 @@
 - **Duplicados exactos como personas fantasma.** En la primera versión del motor, un duplicado exacto de una fila que no coincidía con nada creaba un segundo contacto vacío. Lo vi al razonar sobre qué pasaba con las 15 filas duplicadas inyectadas, y añadí un paso previo que las pega a su original sin contarlas como persona nueva.
 - **Configuración de Next.js 16.** El proyecto generado traía `cacheComponents` activado y la compilación fallaba con `export const dynamic`. Lo vi en el error de `npm run build`; desactivé la opción porque las páginas deben ser dinámicas y mostrar números en vivo.
 - **Fuentes de Google en la plantilla.** Dependían de red en el build; las quité para que compile en cualquier entorno.
-
+- - **Permisos de la clave del servidor.** El esquema SQL que generó la IA no daba permisos de lectura a service_role. En mi proyecto de Supabase no los tenía por defecto, y la web desplegada mostraba "permission denied". Lo detecté al probar la web en vivo, lo diagnostiqué con una consulta de permisos en el SQL Editor y lo arreglé con cuatro sentencias GRANT, que después añadí al esquema del repositorio.
+    
 ## 3. Lo que acabé escribiendo o decidiendo yo
 - Qué es una persona en este negocio, qué etapas del ciclo de vida hay y que *inactivo* son 365 días sin comprar.
 - Que el consentimiento no sea un criterio, sino la puerta de entrada: los segmentos solo leen `audience_email` / `audience_whatsapp`.
 - Fijar la fecha "hoy" del CRM (`as_of_date`) para que los números sean reproducibles.
 - La política de consentimiento: gana la última declaración; en empate, el NO; sin declaración, no.
-- _(Añade aquí algo tuyo: un número que contaste a mano, un cambio que hiciste, una pregunta que le hiciste.)_
+- Las variables de Vercel
 
 ## 4. Una cosa que ahora entiendo y antes no
 La precisión de una regla de identidad no se mide con "cuántas fusiones hace", sino con cuántas **debería haber hecho**: por eso la verdad de referencia vale más que el código. Mi motor tiene precisión del 100 % y recall del 94,4 %: los 18 fallos son personas que **no** puede unir (tienda y feria no comparten ningún dato) y que prefiere dejar en revisión antes que fusionar mal.
