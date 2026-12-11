@@ -225,3 +225,16 @@ do $$ begin
     execute 'revoke execute on function reset_crm(), sync_sequences() from public, anon, authenticated';
   end if;
 end $$;
+
+
+-- ---------- PERMISOS DE LA CLAVE DEL SERVIDOR ----------
+-- En proyectos nuevos de Supabase las tablas creadas por SQL no siempre quedan accesibles para service_role.
+-- Se le dan permisos expresos. A anon / authenticated no se les da nada.
+do $$ begin
+  if exists (select 1 from pg_roles where rolname = 'service_role') then
+    execute 'grant usage on schema public to service_role';
+    execute 'grant all on all tables in schema public to service_role';
+    execute 'grant all on all sequences in schema public to service_role';
+    execute 'grant execute on all functions in schema public to service_role';
+  end if;
+end $$;
