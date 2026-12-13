@@ -1,8 +1,5 @@
 # Registro de IA
 
-> **BORRADOR: edítalo.** Los puntos 2 y 3 describen cosas que ocurrieron de verdad al construir este proyecto con Claude. Antes de entregarlo, añade lo que **tú** comprobaste, preguntaste o corregiste,
-> y quita lo que no puedas explicar. Lo que se marca es que supieras dirigirla, y en el vídeo tendrás que explicar la regla de memoria.
-
 **Herramienta usada:** Claude (chat) para diseñar el modelo, escribir el generador de datos, la normalización, la resolución de identidad, el SQL y las pantallas.
 
 ## 1. Lo que pedí y salió bien a la primera
